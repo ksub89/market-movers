@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:01:06.220675-05:00",
+  "generated_at": "2026-12-01T08:01:07.548307-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -7,20 +7,37 @@
       "date": "2026-12-01",
       "entries": [
         {
+          "ticker": "VSTS",
+          "company": "Vestis Corp",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 1900.106409110625,
+          "eps_estimate": 0.1358,
+          "eps_actual": 0.21,
+          "eps_surprise": 54.64,
+          "revenue_estimate": 663.5522,
+          "revenue_actual": 661.816,
+          "revenue_surprise": -0.26,
+          "price_reaction": -1.59,
+          "mega_cap_override": false,
+          "cmp": 14.38,
+          "ah_bmo_move": null
+        },
+        {
           "ticker": "NIO",
           "company": "NIO Inc ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 6674.328420066834,
+          "market_cap": 6485.655000000001,
           "eps_estimate": -0.0178,
           "eps_actual": -0.0135,
           "eps_surprise": 24.16,
           "revenue_estimate": 4974.4682,
           "revenue_actual": 5094.8464,
           "revenue_surprise": 2.42,
-          "price_reaction": -2.08,
+          "price_reaction": -4.84,
           "mega_cap_override": false,
-          "cmp": 2.83,
+          "cmp": 2.75,
           "ah_bmo_move": null
         },
         {
@@ -28,7 +45,7 @@
           "company": "Marvell Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 133094.17217359584,
+          "market_cap": 132971.2544130562,
           "eps_estimate": 1.1005,
           "eps_actual": null,
           "eps_surprise": null,
@@ -37,7 +54,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 151.59,
+          "cmp": 151.45,
           "ah_bmo_move": null
         }
       ]
@@ -50,16 +67,16 @@
           "company": "Rubrik Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 20176.943211482852,
+          "market_cap": 19919.88454563666,
           "eps_estimate": 0.0823,
           "eps_actual": 0.27,
           "eps_surprise": 228.07,
           "revenue_estimate": 430.4298,
           "revenue_actual": 461.514,
           "revenue_surprise": 7.22,
-          "price_reaction": -16.62,
+          "price_reaction": -17.68,
           "mega_cap_override": false,
-          "cmp": 97.33,
+          "cmp": 96.09,
           "ah_bmo_move": -9.19
         },
         {
@@ -67,7 +84,7 @@
           "company": "Heidmar Maritime Holdings Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 87.32808685496161,
+          "market_cap": 88.67904435328803,
           "eps_estimate": 0.045,
           "eps_actual": 0.11,
           "eps_surprise": 144.44,
@@ -76,7 +93,7 @@
           "revenue_surprise": -16.57,
           "price_reaction": 5.48,
           "mega_cap_override": false,
-          "cmp": 1.48,
+          "cmp": 1.5,
           "ah_bmo_move": null
         },
         {
@@ -84,16 +101,16 @@
           "company": "Cango Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 62.76059882640839,
+          "market_cap": 62.3503992176056,
           "eps_estimate": -0.2669,
           "eps_actual": 0.0299,
           "eps_surprise": 111.2,
           "revenue_estimate": 48.2276,
           "revenue_actual": 27.0703,
           "revenue_surprise": -43.87,
-          "price_reaction": 5.52,
+          "price_reaction": 4.83,
           "mega_cap_override": false,
-          "cmp": 1.53,
+          "cmp": 1.52,
           "ah_bmo_move": null
         },
         {
@@ -101,16 +118,16 @@
           "company": "Pyxis Tankers Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 55.595423358857865,
+          "market_cap": 55.288269048008395,
           "eps_estimate": 0.24,
           "eps_actual": 0.37,
           "eps_surprise": 54.17,
           "revenue_estimate": 11.15,
           "revenue_actual": 12.21,
           "revenue_surprise": 9.51,
-          "price_reaction": 7.95,
+          "price_reaction": 7.36,
           "mega_cap_override": false,
-          "cmp": 5.43,
+          "cmp": 5.4,
           "ah_bmo_move": null
         },
         {
@@ -118,7 +135,7 @@
           "company": "B.O.S. Better Online Solutions",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 30.26,
+          "market_cap": 30.18896551415356,
           "eps_estimate": 0.06,
           "eps_actual": 0.08,
           "eps_surprise": 33.33,
@@ -127,7 +144,7 @@
           "revenue_surprise": 13.93,
           "price_reaction": -3.84,
           "mega_cap_override": false,
-          "cmp": 4.26,
+          "cmp": 4.25,
           "ah_bmo_move": null
         }
       ]
@@ -144,7 +161,7 @@
           "company": "GDS Holdings Limited ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 2631.5550000000003,
+          "market_cap": 2639.3521925640107,
           "eps_estimate": -0.0409,
           "eps_actual": -0.0008,
           "eps_surprise": 98.04,
@@ -153,7 +170,7 @@
           "revenue_surprise": 1.26,
           "price_reaction": 0.07,
           "mega_cap_override": false,
-          "cmp": 13.5,
+          "cmp": 13.54,
           "ah_bmo_move": null
         },
         {
@@ -161,7 +178,7 @@
           "company": "Li Auto Inc ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 9870.285506801605,
+          "market_cap": 9829.566351470947,
           "eps_estimate": -0.108,
           "eps_actual": -0.018,
           "eps_surprise": 83.33,
@@ -170,7 +187,7 @@
           "revenue_surprise": 6.15,
           "price_reaction": 11.03,
           "mega_cap_override": false,
-          "cmp": 12.12,
+          "cmp": 12.07,
           "ah_bmo_move": null
         },
         {
@@ -178,7 +195,7 @@
           "company": "Deere & Co",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 177545.62750420254,
+          "market_cap": 178750.86160298417,
           "eps_estimate": 4.026,
           "eps_actual": 3.89,
           "eps_surprise": -3.38,
@@ -187,7 +204,7 @@
           "revenue_surprise": 1.29,
           "price_reaction": 4.44,
           "mega_cap_override": true,
-          "cmp": 658.49,
+          "cmp": 662.96,
           "ah_bmo_move": null
         }
       ]
