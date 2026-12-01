@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:01:05.153183-05:00",
+  "generated_at": "2026-11-30T21:01:04.704536-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -7,20 +7,37 @@
       "date": "2026-11-30",
       "entries": [
         {
+          "ticker": "RBRK",
+          "company": "Rubrik Inc",
+          "session": "AMC",
+          "report_time": "16:30",
+          "market_cap": 24198.64993649267,
+          "eps_estimate": 0.0822,
+          "eps_actual": 0.27,
+          "eps_surprise": 228.47,
+          "revenue_estimate": 430.4286,
+          "revenue_actual": 461.514,
+          "revenue_surprise": 7.22,
+          "price_reaction": null,
+          "mega_cap_override": false,
+          "cmp": 116.73,
+          "ah_bmo_move": -9.19
+        },
+        {
           "ticker": "BOSC",
           "company": "B.O.S. Better Online Solutions",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 31.47,
+          "market_cap": 30.26235042839461,
           "eps_estimate": 0.06,
           "eps_actual": 0.08,
           "eps_surprise": 33.33,
           "revenue_estimate": 11.371,
           "revenue_actual": 12.955,
           "revenue_surprise": 13.93,
-          "price_reaction": 0.0,
+          "price_reaction": -3.84,
           "mega_cap_override": false,
-          "cmp": 4.43,
+          "cmp": 4.26,
           "ah_bmo_move": null
         }
       ]
@@ -37,7 +54,7 @@
           "company": "GDS Holdings Limited ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 2682.236844615936,
+          "market_cap": 2639.3521925640107,
           "eps_estimate": -0.0409,
           "eps_actual": -0.0008,
           "eps_surprise": 98.04,
@@ -46,7 +63,7 @@
           "revenue_surprise": 1.26,
           "price_reaction": 0.07,
           "mega_cap_override": false,
-          "cmp": 13.76,
+          "cmp": 13.54,
           "ah_bmo_move": null
         },
         {
@@ -54,7 +71,7 @@
           "company": "Li Auto Inc ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 10114.599662132263,
+          "market_cap": 10106.455675735473,
           "eps_estimate": -0.108,
           "eps_actual": -0.018,
           "eps_surprise": 83.33,
@@ -63,7 +80,7 @@
           "revenue_surprise": 6.15,
           "price_reaction": 11.03,
           "mega_cap_override": false,
-          "cmp": 12.42,
+          "cmp": 12.41,
           "ah_bmo_move": null
         },
         {
@@ -71,7 +88,7 @@
           "company": "Deere & Co",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 176675.73057329239,
+          "market_cap": 177672.3604522072,
           "eps_estimate": 4.026,
           "eps_actual": 3.89,
           "eps_surprise": -3.38,
@@ -80,7 +97,7 @@
           "revenue_surprise": 1.29,
           "price_reaction": 4.44,
           "mega_cap_override": true,
-          "cmp": 655.26,
+          "cmp": 658.96,
           "ah_bmo_move": null
         }
       ]
@@ -93,7 +110,7 @@
           "company": "Kohl's Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 3148.46,
+          "market_cap": 3143.9248440610304,
           "eps_estimate": -0.0006,
           "eps_actual": 1.76,
           "eps_surprise": 293433.33,
@@ -102,7 +119,7 @@
           "revenue_surprise": 1.92,
           "price_reaction": 19.48,
           "mega_cap_override": false,
-          "cmp": 27.77,
+          "cmp": 27.73,
           "ah_bmo_move": null
         },
         {
@@ -110,7 +127,7 @@
           "company": "Titan Machinery Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 527.1340007925319,
+          "market_cap": 522.8980953181097,
           "eps_estimate": -0.0525,
           "eps_actual": 0.05,
           "eps_surprise": 195.24,
@@ -119,7 +136,7 @@
           "revenue_surprise": 1.33,
           "price_reaction": -1.78,
           "mega_cap_override": false,
-          "cmp": 22.4,
+          "cmp": 22.22,
           "ah_bmo_move": null
         },
         {
@@ -127,7 +144,7 @@
           "company": "Embecta Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 450.775711894127,
+          "market_cap": 450.4414003415664,
           "eps_estimate": 0.2897,
           "eps_actual": 0.72,
           "eps_surprise": 148.53,
@@ -136,7 +153,7 @@
           "revenue_surprise": 11.72,
           "price_reaction": 40.64,
           "mega_cap_override": false,
-          "cmp": 7.96,
+          "cmp": 7.95,
           "ah_bmo_move": null
         },
         {
@@ -144,7 +161,7 @@
           "company": "Cleanspark Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1339.0248336259633,
+          "market_cap": 1328.604416572156,
           "eps_estimate": -0.3465,
           "eps_actual": 0.04,
           "eps_surprise": 111.54,
@@ -153,7 +170,7 @@
           "revenue_surprise": -7.14,
           "price_reaction": 1.27,
           "mega_cap_override": false,
-          "cmp": 5.14,
+          "cmp": 5.1,
           "ah_bmo_move": null
         },
         {
@@ -161,16 +178,16 @@
           "company": "Kingsoft Cloud Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 2108.797605762482,
+          "market_cap": 2086.1386633872985,
           "eps_estimate": -0.0455,
           "eps_actual": -0.003,
           "eps_surprise": 93.41,
           "revenue_estimate": 501.3831,
-          "revenue_actual": 521.8159,
-          "revenue_surprise": 4.08,
+          "revenue_actual": 521.8708,
+          "revenue_surprise": 4.09,
           "price_reaction": 3.33,
           "mega_cap_override": false,
-          "cmp": 6.98,
+          "cmp": 6.91,
           "ah_bmo_move": null
         },
         {
@@ -178,7 +195,7 @@
           "company": "CMB.Tech NV",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 5250.684063568116,
+          "market_cap": 5272.388922138214,
           "eps_estimate": 0.7713,
           "eps_actual": 1.29,
           "eps_surprise": 67.25,
@@ -187,7 +204,7 @@
           "revenue_surprise": 37.13,
           "price_reaction": 4.22,
           "mega_cap_override": false,
-          "cmp": 18.1,
+          "cmp": 18.17,
           "ah_bmo_move": null
         },
         {
@@ -195,7 +212,7 @@
           "company": "Dell Technologies Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 205761.72537354333,
+          "market_cap": 208800.90963579944,
           "eps_estimate": 6.5955,
           "eps_actual": 9.45,
           "eps_surprise": 43.28,
@@ -204,7 +221,7 @@
           "revenue_surprise": 11.38,
           "price_reaction": 0.6,
           "mega_cap_override": false,
-          "cmp": 323.62,
+          "cmp": 328.4,
           "ah_bmo_move": null
         },
         {
@@ -212,7 +229,7 @@
           "company": "Dicks Sporting Goods Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 14628.4830997439,
+          "market_cap": 13387.952433489556,
           "eps_estimate": 1.4127,
           "eps_actual": 1.94,
           "eps_surprise": 37.33,
@@ -221,7 +238,7 @@
           "revenue_surprise": 1.07,
           "price_reaction": 14.59,
           "mega_cap_override": false,
-          "cmp": 164.5,
+          "cmp": 150.55,
           "ah_bmo_move": null
         },
         {
@@ -229,7 +246,7 @@
           "company": "GoodRx Holdings Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 809.1340540117401,
+          "market_cap": 771.3253059675174,
           "eps_estimate": 0.0744,
           "eps_actual": 0.1,
           "eps_surprise": 34.41,
@@ -238,7 +255,7 @@
           "revenue_surprise": 7.58,
           "price_reaction": -20.67,
           "mega_cap_override": false,
-          "cmp": 2.35,
+          "cmp": 2.24,
           "ah_bmo_move": null
         },
         {
@@ -246,7 +263,7 @@
           "company": "Dollar Tree Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 27605.323458665047,
+          "market_cap": 27387.798008576483,
           "eps_estimate": 0.9124,
           "eps_actual": 1.16,
           "eps_surprise": 27.14,
@@ -255,7 +272,7 @@
           "revenue_surprise": 0.77,
           "price_reaction": 11.18,
           "mega_cap_override": false,
-          "cmp": 148.48,
+          "cmp": 147.31,
           "ah_bmo_move": null
         },
         {
@@ -263,7 +280,7 @@
           "company": "J.M. Smucker Co",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 13523.999549423092,
+          "market_cap": 13952.875560275765,
           "eps_estimate": 2.5643,
           "eps_actual": 3.2,
           "eps_surprise": 24.79,
@@ -272,7 +289,7 @@
           "revenue_surprise": 0.48,
           "price_reaction": -1.45,
           "mega_cap_override": false,
-          "cmp": 126.45,
+          "cmp": 130.46,
           "ah_bmo_move": null
         },
         {
@@ -280,7 +297,7 @@
           "company": "Abercrombie & Fitch Co",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 7745.332582613237,
+          "market_cap": 7897.884183875241,
           "eps_estimate": 3.0837,
           "eps_actual": 3.82,
           "eps_surprise": 23.88,
@@ -289,7 +306,7 @@
           "revenue_surprise": 4.84,
           "price_reaction": 19.69,
           "mega_cap_override": false,
-          "cmp": 182.52,
+          "cmp": 186.12,
           "ah_bmo_move": null
         },
         {
@@ -297,7 +314,7 @@
           "company": "Analog Devices Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 168695.39735549132,
+          "market_cap": 169356.66164925107,
           "eps_estimate": 3.8961,
           "eps_actual": 4.06,
           "eps_surprise": 4.21,
@@ -306,7 +323,7 @@
           "revenue_surprise": 1.02,
           "price_reaction": -17.37,
           "mega_cap_override": true,
-          "cmp": 349.5,
+          "cmp": 350.87,
           "ah_bmo_move": null
         },
         {
@@ -314,7 +331,7 @@
           "company": "Medtronic Plc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 121828.14369075005,
+          "market_cap": 121188.55871372699,
           "eps_estimate": 1.3345,
           "eps_actual": 1.34,
           "eps_surprise": 0.41,
@@ -323,7 +340,7 @@
           "revenue_surprise": -1.22,
           "price_reaction": -4.56,
           "mega_cap_override": true,
-          "cmp": 95.24,
+          "cmp": 94.74,
           "ah_bmo_move": null
         }
       ]
