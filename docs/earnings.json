@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:00:59.921770-05:00",
+  "generated_at": "2026-12-02T07:01:02.207900-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -7,20 +7,37 @@
       "date": "2026-12-02",
       "entries": [
         {
+          "ticker": "SIG",
+          "company": "Signet Jewelers Ltd",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 3766.7190460494053,
+          "eps_estimate": 0.8475,
+          "eps_actual": 1.32,
+          "eps_surprise": 55.75,
+          "revenue_estimate": 1399.8939,
+          "revenue_actual": 1346.3,
+          "revenue_surprise": -3.83,
+          "price_reaction": -6.46,
+          "mega_cap_override": false,
+          "cmp": 101.0,
+          "ah_bmo_move": null
+        },
+        {
           "ticker": "BMO",
           "company": "Bank of Montreal",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 110703.43571014404,
+          "market_cap": 107297.2191772461,
           "eps_estimate": 2.613,
           "eps_actual": null,
           "eps_surprise": null,
           "revenue_estimate": 6908.6341,
           "revenue_actual": null,
           "revenue_surprise": null,
-          "price_reaction": 2.36,
+          "price_reaction": -0.79,
           "mega_cap_override": true,
-          "cmp": 160.05,
+          "cmp": 155.13,
           "ah_bmo_move": null
         },
         {
@@ -45,7 +62,7 @@
           "company": "Salesforce Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 161225.69042315776,
+          "market_cap": 161678.34292196977,
           "eps_estimate": 3.4474,
           "eps_actual": null,
           "eps_surprise": null,
@@ -54,7 +71,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 195.9,
+          "cmp": 196.45,
           "ah_bmo_move": null
         },
         {
@@ -62,7 +79,7 @@
           "company": "Snowflake Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 104012.49225845249,
+          "market_cap": 104379.39648418604,
           "eps_estimate": 0.5988,
           "eps_actual": null,
           "eps_surprise": null,
@@ -71,7 +88,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 294.82,
+          "cmp": 295.86,
           "ah_bmo_move": null
         }
       ]
@@ -101,7 +118,7 @@
           "company": "Vestis Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 2085.529701942927,
+          "market_cap": 2094.741308929504,
           "eps_estimate": 0.1678,
           "eps_actual": 0.21,
           "eps_surprise": 25.15,
@@ -110,7 +127,7 @@
           "revenue_surprise": -0.44,
           "price_reaction": 8.01,
           "mega_cap_override": false,
-          "cmp": 15.78,
+          "cmp": 15.85,
           "ah_bmo_move": null
         },
         {
@@ -118,7 +135,7 @@
           "company": "NIO Inc ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 6203.8239944314955,
+          "market_cap": 6202.64486989975,
           "eps_estimate": -0.0178,
           "eps_actual": -0.0135,
           "eps_surprise": 24.16,
@@ -135,16 +152,16 @@
           "company": "Gitlab Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 10052.641553018839,
+          "market_cap": 9946.017680927074,
           "eps_estimate": 0.1998,
           "eps_actual": 0.24,
           "eps_surprise": 20.12,
           "revenue_estimate": 282.32,
           "revenue_actual": 293.608,
           "revenue_surprise": 4.0,
-          "price_reaction": 26.84,
+          "price_reaction": 25.5,
           "mega_cap_override": false,
-          "cmp": 60.34,
+          "cmp": 59.7,
           "ah_bmo_move": 23.75
         },
         {
@@ -152,16 +169,16 @@
           "company": "Marvell Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 124027.98731135309,
+          "market_cap": 124946.44758435801,
           "eps_estimate": 1.1005,
           "eps_actual": 1.11,
           "eps_surprise": 0.86,
           "revenue_estimate": 3154.1148,
           "revenue_actual": 3155.2,
           "revenue_surprise": 0.03,
-          "price_reaction": -8.07,
+          "price_reaction": -7.39,
           "mega_cap_override": true,
-          "cmp": 141.06,
+          "cmp": 142.31,
           "ah_bmo_move": null
         }
       ]
@@ -174,7 +191,7 @@
           "company": "Rubrik Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 20388.388960924112,
+          "market_cap": 20419.4849395901,
           "eps_estimate": 0.0823,
           "eps_actual": 0.27,
           "eps_surprise": 228.07,
@@ -183,7 +200,7 @@
           "revenue_surprise": 7.22,
           "price_reaction": -13.6,
           "mega_cap_override": false,
-          "cmp": 98.35,
+          "cmp": 98.5,
           "ah_bmo_move": -9.19
         },
         {
@@ -191,7 +208,7 @@
           "company": "Heidmar Maritime Holdings Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 86.52517949547672,
+          "market_cap": 87.89972180992253,
           "eps_estimate": 0.045,
           "eps_actual": 0.11,
           "eps_surprise": 144.44,
@@ -200,7 +217,7 @@
           "revenue_surprise": -16.57,
           "price_reaction": 5.48,
           "mega_cap_override": false,
-          "cmp": 1.47,
+          "cmp": 1.49,
           "ah_bmo_move": null
         },
         {
