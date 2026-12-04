@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:00:33.247628-05:00",
+  "generated_at": "2026-12-04T07:00:31.187798-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -15,16 +15,16 @@
           "company": "Zumiez Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 175.53505331635583,
+          "market_cap": 174.7685217624103,
           "eps_estimate": 0.1,
           "eps_actual": 0.27,
           "eps_surprise": 170.0,
           "revenue_estimate": 224.4835,
           "revenue_actual": 223.155,
           "revenue_surprise": -0.59,
-          "price_reaction": -13.78,
+          "price_reaction": -14.16,
           "mega_cap_override": false,
-          "cmp": 11.45,
+          "cmp": 11.4,
           "ah_bmo_move": null
         },
         {
@@ -66,16 +66,16 @@
           "company": "Argan Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4664.917313754309,
+          "market_cap": 4663.093367803318,
           "eps_estimate": 3.1583,
           "eps_actual": 4.35,
           "eps_surprise": 37.73,
           "revenue_estimate": 362.5672,
           "revenue_actual": 412.88,
           "revenue_surprise": 13.88,
-          "price_reaction": 5.17,
+          "price_reaction": 5.13,
           "mega_cap_override": false,
-          "cmp": 332.5,
+          "cmp": 332.37,
           "ah_bmo_move": null
         },
         {
@@ -83,16 +83,16 @@
           "company": "ServiceTitan Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 6850.18518911902,
+          "market_cap": 6849.220304125296,
           "eps_estimate": 0.2629,
           "eps_actual": 0.35,
           "eps_surprise": 33.13,
           "revenue_estimate": 286.886,
           "revenue_actual": 295.982,
           "revenue_surprise": 3.17,
-          "price_reaction": -0.43,
+          "price_reaction": -0.45,
           "mega_cap_override": false,
-          "cmp": 71.01,
+          "cmp": 71.0,
           "ah_bmo_move": -1.92
         },
         {
@@ -100,7 +100,7 @@
           "company": "Science Applications International Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 7070.2243278394,
+          "market_cap": 7088.24,
           "eps_estimate": 2.348,
           "eps_actual": 3.07,
           "eps_surprise": 30.75,
@@ -109,7 +109,7 @@
           "revenue_surprise": 6.29,
           "price_reaction": 12.78,
           "mega_cap_override": false,
-          "cmp": 168.75,
+          "cmp": 169.18,
           "ah_bmo_move": null
         },
         {
@@ -117,16 +117,16 @@
           "company": "Samsara Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 23903.350378984975,
+          "market_cap": 23863.412596426006,
           "eps_estimate": 0.1881,
           "eps_actual": 0.24,
           "eps_surprise": 27.59,
           "revenue_estimate": 515.2217,
           "revenue_actual": 541.164,
           "revenue_surprise": 5.04,
-          "price_reaction": -2.4,
+          "price_reaction": -2.56,
           "mega_cap_override": false,
-          "cmp": 40.82,
+          "cmp": 40.75,
           "ah_bmo_move": null
         },
         {
@@ -134,7 +134,7 @@
           "company": "DSC Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 100.14,
+          "market_cap": 110.08390469312668,
           "eps_estimate": -0.006,
           "eps_actual": -0.0045,
           "eps_surprise": 25.0,
@@ -143,7 +143,7 @@
           "revenue_surprise": -8.8,
           "price_reaction": -6.98,
           "mega_cap_override": false,
-          "cmp": 2.0,
+          "cmp": 2.2,
           "ah_bmo_move": null
         },
         {
@@ -151,16 +151,16 @@
           "company": "ChargePoint Holdings Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 262.33951137748204,
+          "market_cap": 258.8918839825758,
           "eps_estimate": -1.1515,
           "eps_actual": -0.89,
           "eps_surprise": 22.71,
           "revenue_estimate": 110.7705,
           "revenue_actual": 120.735,
           "revenue_surprise": 9.0,
-          "price_reaction": 15.76,
+          "price_reaction": 14.24,
           "mega_cap_override": false,
-          "cmp": 9.77,
+          "cmp": 9.64,
           "ah_bmo_move": 16.11
         },
         {
@@ -168,16 +168,16 @@
           "company": "Guidewire Software Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 11087.449526674603,
+          "market_cap": 11068.44471105651,
           "eps_estimate": 0.7424,
           "eps_actual": 0.9,
           "eps_surprise": 21.23,
           "revenue_estimate": 376.4112,
           "revenue_actual": 381.369,
           "revenue_surprise": 1.32,
-          "price_reaction": -11.2,
+          "price_reaction": -11.35,
           "mega_cap_override": false,
-          "cmp": 134.18,
+          "cmp": 133.95,
           "ah_bmo_move": -12.48
         },
         {
@@ -185,16 +185,16 @@
           "company": "SentinelOne Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 10441.478585275454,
+          "market_cap": 10375.34903502367,
           "eps_estimate": 0.0916,
           "eps_actual": 0.11,
           "eps_surprise": 20.09,
           "revenue_estimate": 310.1705,
           "revenue_actual": 314.676,
           "revenue_surprise": 1.45,
-          "price_reaction": 12.87,
+          "price_reaction": 12.15,
           "mega_cap_override": false,
-          "cmp": 30.0,
+          "cmp": 29.81,
           "ah_bmo_move": 12.9
         },
         {
@@ -219,7 +219,7 @@
           "company": "Royal Bank Of Canada",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 270802.98423156736,
+          "market_cap": 259294.19999999998,
           "eps_estimate": 2.9017,
           "eps_actual": 2.8957,
           "eps_surprise": -0.21,
@@ -228,7 +228,7 @@
           "revenue_surprise": -0.99,
           "price_reaction": -0.48,
           "mega_cap_override": true,
-          "cmp": 195.3,
+          "cmp": 187.0,
           "ah_bmo_move": null
         }
       ]
@@ -258,7 +258,7 @@
           "company": "Netskope Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 15371.798526776845,
+          "market_cap": 15342.57470236913,
           "eps_estimate": -0.033,
           "eps_actual": -0.01,
           "eps_surprise": 69.7,
@@ -267,7 +267,7 @@
           "revenue_surprise": 2.25,
           "price_reaction": 30.76,
           "mega_cap_override": false,
-          "cmp": 36.82,
+          "cmp": 36.75,
           "ah_bmo_move": 12.64
         },
         {
@@ -275,7 +275,7 @@
           "company": "Macy's Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 5325.405485064219,
+          "market_cap": 5302.082500925912,
           "eps_estimate": -0.1682,
           "eps_actual": -0.06,
           "eps_surprise": 64.33,
@@ -284,7 +284,7 @@
           "revenue_surprise": 0.22,
           "price_reaction": -15.38,
           "mega_cap_override": false,
-          "cmp": 20.55,
+          "cmp": 20.46,
           "ah_bmo_move": null
         },
         {
@@ -377,7 +377,7 @@
           "company": "C3.ai Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1143.0993694289555,
+          "market_cap": 1151.1865587949164,
           "eps_estimate": -0.2128,
           "eps_actual": -0.17,
           "eps_surprise": 20.11,
@@ -386,7 +386,7 @@
           "revenue_surprise": 0.18,
           "price_reaction": -34.46,
           "mega_cap_override": false,
-          "cmp": 7.11,
+          "cmp": 7.16,
           "ah_bmo_move": -16.85
         },
         {
@@ -394,7 +394,7 @@
           "company": "Salesforce Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 149662.55102727158,
+          "market_cap": 149771.59199420887,
           "eps_estimate": 3.4474,
           "eps_actual": 4.14,
           "eps_surprise": 20.09,
@@ -403,7 +403,7 @@
           "revenue_surprise": 1.45,
           "price_reaction": -4.93,
           "mega_cap_override": false,
-          "cmp": 181.85,
+          "cmp": 181.98,
           "ah_bmo_move": -9.84
         },
         {
@@ -428,7 +428,7 @@
           "company": "Bank Of Nova Scotia",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 103489.37832740785,
+          "market_cap": 108099.48050346375,
           "eps_estimate": 1.5121,
           "eps_actual": 1.5183,
           "eps_surprise": 0.41,
@@ -437,7 +437,7 @@
           "revenue_surprise": -1.05,
           "price_reaction": -0.06,
           "mega_cap_override": true,
-          "cmp": 84.04,
+          "cmp": 87.78,
           "ah_bmo_move": null
         }
       ]
@@ -501,7 +501,7 @@
           "company": "Gitlab Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 8855.4731327106,
+          "market_cap": 8867.812536312902,
           "eps_estimate": 0.1998,
           "eps_actual": 0.24,
           "eps_surprise": 20.12,
@@ -510,7 +510,7 @@
           "revenue_surprise": 4.0,
           "price_reaction": 12.91,
           "mega_cap_override": false,
-          "cmp": 53.25,
+          "cmp": 53.32,
           "ah_bmo_move": 23.75
         },
         {
@@ -518,7 +518,7 @@
           "company": "Marvell Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 133310.7651999185,
+          "market_cap": 133802.55506517144,
           "eps_estimate": 1.1005,
           "eps_actual": 1.11,
           "eps_surprise": 0.86,
@@ -527,7 +527,7 @@
           "revenue_surprise": 0.03,
           "price_reaction": 0.16,
           "mega_cap_override": true,
-          "cmp": 151.8,
+          "cmp": 152.36,
           "ah_bmo_move": null
         }
       ]
