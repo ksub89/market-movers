@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:01:19.771591-05:00",
+  "generated_at": "2026-12-07T07:01:15.498648-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -19,7 +19,7 @@
           "company": "Zumiez Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 197.45040175437927,
+          "market_cap": 197.6037052631378,
           "eps_estimate": 0.1,
           "eps_actual": 0.27,
           "eps_surprise": 170.0,
@@ -28,7 +28,7 @@
           "revenue_surprise": -0.59,
           "price_reaction": -3.01,
           "mega_cap_override": false,
-          "cmp": 12.88,
+          "cmp": 12.89,
           "ah_bmo_move": null
         },
         {
@@ -70,7 +70,7 @@
           "company": "Argan Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4340.601468505859,
+          "market_cap": 4339.057945861816,
           "eps_estimate": 3.1583,
           "eps_actual": 4.35,
           "eps_surprise": 37.73,
@@ -79,7 +79,7 @@
           "revenue_surprise": 13.88,
           "price_reaction": -0.48,
           "mega_cap_override": false,
-          "cmp": 309.38,
+          "cmp": 309.27,
           "ah_bmo_move": null
         },
         {
@@ -121,7 +121,7 @@
           "company": "Samsara Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 25225.5600050354,
+          "market_cap": 25325.407510833742,
           "eps_estimate": 0.1881,
           "eps_actual": 0.24,
           "eps_surprise": 27.59,
@@ -130,7 +130,7 @@
           "revenue_surprise": 5.04,
           "price_reaction": 2.87,
           "mega_cap_override": false,
-          "cmp": 43.08,
+          "cmp": 43.25,
           "ah_bmo_move": null
         },
         {
@@ -155,7 +155,7 @@
           "company": "ChargePoint Holdings Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 247.28850102424622,
+          "market_cap": 247.06833930015566,
           "eps_estimate": -1.1515,
           "eps_actual": -0.89,
           "eps_surprise": 22.71,
@@ -164,7 +164,7 @@
           "revenue_surprise": 9.0,
           "price_reaction": 11.37,
           "mega_cap_override": false,
-          "cmp": 9.21,
+          "cmp": 9.2,
           "ah_bmo_move": 16.11
         },
         {
@@ -172,7 +172,7 @@
           "company": "SentinelOne Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 11410.297408676148,
+          "market_cap": 11377.754022026062,
           "eps_estimate": 0.0916,
           "eps_actual": 0.11,
           "eps_surprise": 20.09,
@@ -181,7 +181,7 @@
           "revenue_surprise": 1.45,
           "price_reaction": 19.98,
           "mega_cap_override": false,
-          "cmp": 32.78,
+          "cmp": 32.69,
           "ah_bmo_move": 12.9
         },
         {
@@ -223,7 +223,7 @@
           "company": "Royal Bank Of Canada",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 263454.0,
+          "market_cap": 272193.32916870114,
           "eps_estimate": 2.9017,
           "eps_actual": 2.8957,
           "eps_surprise": -0.21,
@@ -232,7 +232,7 @@
           "revenue_surprise": -0.99,
           "price_reaction": -0.48,
           "mega_cap_override": true,
-          "cmp": 190.0,
+          "cmp": 196.3,
           "ah_bmo_move": null
         }
       ]
@@ -262,7 +262,7 @@
           "company": "Netskope Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 15012.318749999999,
+          "market_cap": 15066.90930290222,
           "eps_estimate": -0.033,
           "eps_actual": -0.01,
           "eps_surprise": 69.7,
@@ -271,7 +271,7 @@
           "revenue_surprise": 2.25,
           "price_reaction": 30.76,
           "mega_cap_override": false,
-          "cmp": 37.81,
+          "cmp": 37.95,
           "ah_bmo_move": 12.64
         },
         {
@@ -279,7 +279,7 @@
           "company": "Macy's Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 5354.1900000000005,
+          "market_cap": 5314.438221473694,
           "eps_estimate": -0.1682,
           "eps_actual": -0.06,
           "eps_surprise": 64.33,
@@ -288,7 +288,7 @@
           "revenue_surprise": 0.22,
           "price_reaction": -15.38,
           "mega_cap_override": false,
-          "cmp": 20.5,
+          "cmp": 20.35,
           "ah_bmo_move": null
         },
         {
@@ -330,7 +330,7 @@
           "company": "Rare Earths Americas Inc",
           "session": "12:00",
           "report_time": "12:00",
-          "market_cap": 90.12800399780274,
+          "market_cap": 90.33759880065918,
           "eps_estimate": -0.35,
           "eps_actual": -0.2,
           "eps_surprise": 42.86,
@@ -339,7 +339,7 @@
           "revenue_surprise": null,
           "price_reaction": 0.9,
           "mega_cap_override": false,
-          "cmp": 4.3,
+          "cmp": 4.31,
           "ah_bmo_move": null
         },
         {
@@ -381,7 +381,7 @@
           "company": "C3.ai Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1078.8338061332702,
+          "market_cap": 1076.1487370777131,
           "eps_estimate": -0.2128,
           "eps_actual": -0.17,
           "eps_surprise": 20.11,
@@ -390,7 +390,7 @@
           "revenue_surprise": 0.18,
           "price_reaction": -34.46,
           "mega_cap_override": false,
-          "cmp": 6.71,
+          "cmp": 6.69,
           "ah_bmo_move": -16.85
         },
         {
@@ -398,7 +398,7 @@
           "company": "Salesforce Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 149555.56100463867,
+          "market_cap": 149720.158493042,
           "eps_estimate": 3.4474,
           "eps_actual": 4.14,
           "eps_surprise": 20.09,
@@ -407,7 +407,7 @@
           "revenue_surprise": 1.45,
           "price_reaction": -4.93,
           "mega_cap_override": false,
-          "cmp": 181.72,
+          "cmp": 181.92,
           "ah_bmo_move": -9.84
         },
         {
@@ -415,7 +415,7 @@
           "company": "Snowflake Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 102982.3178466797,
+          "market_cap": 103052.88215332032,
           "eps_estimate": 0.5988,
           "eps_actual": 0.57,
           "eps_surprise": -4.81,
@@ -424,7 +424,7 @@
           "revenue_surprise": 4.86,
           "price_reaction": -5.07,
           "mega_cap_override": true,
-          "cmp": 291.9,
+          "cmp": 292.1,
           "ah_bmo_move": 8.0
         },
         {
