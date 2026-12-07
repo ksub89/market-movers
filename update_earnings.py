@@ -172,7 +172,11 @@ def fetch_quotes(tickers: list[str]) -> dict:
     CHUNK = 100  # defensive cap on symbols per request; Finviz's own limit is higher
     for i in range(0, len(tickers), CHUNK):
         chunk = tickers[i : i + CHUNK]
-        url = f"{SCREENER_BASE}?v=111&t={','.join(chunk)}&auth={FINVIZ_TOKEN}"
+        # type=stocks: see update_market_maps.py's fetch_count() for why —
+        # Finviz retired the old no-type screener export (which silently
+        # mixed in ETFs). Every qualifying earnings ticker here is a stock,
+        # so this is purely a format fix, not a filtering change.
+        url = f"{SCREENER_BASE}?type=stocks&v=111&t={','.join(chunk)}&auth={FINVIZ_TOKEN}"
         try:
             r = requests.get(url, timeout=30)
             r.raise_for_status()

@@ -69,7 +69,14 @@ FILTERS = {
 
 def fetch_count(filter_str: str) -> int:
     """Hit one Finviz Elite screener export and return the number of matching rows."""
-    url = f"{BASE}?v=111&f={filter_str}&ft=4&auth={FINVIZ_TOKEN}"
+    # type=stocks: Finviz split /export/screener into separate stock/ETF
+    # products and is retiring the old no-type URL (which silently returned
+    # stocks AND ETFs mixed together — confirmed live: the same filter
+    # string returned ~4,910 rows without type= vs ~3,201 with type=stocks,
+    # since ETFs were sneaking into every one of our "universe"/MA counts).
+    # Explicit and required going forward for every one of our filters,
+    # which are all stock-specific technicals anyway.
+    url = f"{BASE}?type=stocks&v=111&f={filter_str}&ft=4&auth={FINVIZ_TOKEN}"
     r = requests.get(url, timeout=30)
     r.raise_for_status()
     text = r.text
