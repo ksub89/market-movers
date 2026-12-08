@@ -1,11 +1,29 @@
 {
-  "generated_at": "2026-12-08T06:00:45.465376-05:00",
+  "generated_at": "2026-12-08T07:00:43.061035-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
     {
       "date": "2026-12-08",
-      "entries": []
+      "entries": [
+        {
+          "ticker": "DBI",
+          "company": "Designer Brands Inc",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 224.94732718112593,
+          "eps_estimate": 0.2449,
+          "eps_actual": 0.31,
+          "eps_surprise": 26.58,
+          "revenue_estimate": 760.6225,
+          "revenue_actual": 755.398,
+          "revenue_surprise": -0.69,
+          "price_reaction": 7.32,
+          "mega_cap_override": false,
+          "cmp": 4.4,
+          "ah_bmo_move": null
+        }
+      ]
     },
     {
       "date": "2026-12-07",
@@ -74,7 +92,7 @@
           "company": "Argan Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4280.465681589965,
+          "market_cap": 4252.942707750034,
           "eps_estimate": 3.1583,
           "eps_actual": 4.35,
           "eps_surprise": 37.73,
@@ -83,7 +101,7 @@
           "revenue_surprise": 13.88,
           "price_reaction": -0.48,
           "mega_cap_override": false,
-          "cmp": 309.49,
+          "cmp": 307.5,
           "ah_bmo_move": null
         },
         {
@@ -108,7 +126,7 @@
           "company": "Science Applications International Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 7008.66,
+          "market_cap": 7004.4629414523,
           "eps_estimate": 2.348,
           "eps_actual": 3.07,
           "eps_surprise": 30.75,
@@ -117,7 +135,7 @@
           "revenue_surprise": 6.29,
           "price_reaction": 12.78,
           "mega_cap_override": false,
-          "cmp": 167.0,
+          "cmp": 166.9,
           "ah_bmo_move": null
         },
         {
@@ -159,7 +177,7 @@
           "company": "ChargePoint Holdings Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 225.9841067862109,
+          "market_cap": 225.69567362452617,
           "eps_estimate": -1.1515,
           "eps_actual": -0.89,
           "eps_surprise": 22.71,
@@ -168,7 +186,7 @@
           "revenue_surprise": 9.0,
           "price_reaction": 11.37,
           "mega_cap_override": false,
-          "cmp": 7.6,
+          "cmp": 7.59,
           "ah_bmo_move": null
         },
         {
@@ -176,7 +194,7 @@
           "company": "SentinelOne Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 11222.748191949591,
+          "market_cap": 11274.786196053174,
           "eps_estimate": 0.0916,
           "eps_actual": 0.11,
           "eps_surprise": 20.09,
@@ -185,7 +203,7 @@
           "revenue_surprise": 1.45,
           "price_reaction": 19.98,
           "mega_cap_override": false,
-          "cmp": 32.35,
+          "cmp": 32.5,
           "ah_bmo_move": null
         },
         {
