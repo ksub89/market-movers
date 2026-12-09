@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:00:46.448812-05:00",
+  "generated_at": "2026-12-09T07:00:46.418198-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -11,7 +11,7 @@
           "company": "Broadcom Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1462878.9364262982,
+          "market_cap": 1461170.842847268,
           "eps_estimate": 3.8291,
           "eps_actual": null,
           "eps_surprise": null,
@@ -20,7 +20,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 306.45,
+          "cmp": 306.09,
           "ah_bmo_move": null
         }
       ]
@@ -33,14 +33,14 @@
           "company": "17 Education & Technology Group Inc ADR",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 29.368877493303316,
+          "market_cap": 29.404664897765294,
           "eps_estimate": -0.003,
           "eps_actual": 0.0015,
           "eps_surprise": 150.0,
           "revenue_estimate": 15.658,
           "revenue_actual": 16.6416,
           "revenue_surprise": 6.28,
-          "price_reaction": -6.62,
+          "price_reaction": -6.5,
           "mega_cap_override": false,
           "cmp": 2.71,
           "ah_bmo_move": null
@@ -50,16 +50,16 @@
           "company": "AeroVironment Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 6151.848184094725,
+          "market_cap": 6068.314186345921,
           "eps_estimate": 0.4168,
           "eps_actual": 0.89,
           "eps_surprise": 113.53,
           "revenue_estimate": 509.7896,
           "revenue_actual": 549.47,
           "revenue_surprise": 7.78,
-          "price_reaction": 15.68,
+          "price_reaction": 14.11,
           "mega_cap_override": false,
-          "cmp": 121.05,
+          "cmp": 119.41,
           "ah_bmo_move": 14.64
         },
         {
@@ -67,16 +67,16 @@
           "company": "Lululemon Athletica Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 10169.063387106595,
+          "market_cap": 10200.799964472359,
           "eps_estimate": 1.0524,
           "eps_actual": 1.74,
           "eps_surprise": 65.34,
           "revenue_estimate": 2313.0485,
           "revenue_actual": 2343.394,
           "revenue_surprise": 1.31,
-          "price_reaction": -8.66,
+          "price_reaction": -8.37,
           "mega_cap_override": false,
-          "cmp": 87.85,
+          "cmp": 88.07,
           "ah_bmo_move": -5.64
         },
         {
@@ -84,16 +84,16 @@
           "company": "Navan Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 8397.675427723761,
+          "market_cap": 8431.557324040954,
           "eps_estimate": 0.1166,
           "eps_actual": 0.16,
           "eps_surprise": 37.22,
           "revenue_estimate": 254.3941,
           "revenue_actual": 273.474,
           "revenue_surprise": 7.5,
-          "price_reaction": 12.07,
+          "price_reaction": 12.52,
           "mega_cap_override": false,
-          "cmp": 32.4,
+          "cmp": 32.35,
           "ah_bmo_move": 12.07
         },
         {
@@ -101,7 +101,7 @@
           "company": "Designer Brands Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 226.9873942548309,
+          "market_cap": 221.87507049677936,
           "eps_estimate": 0.2449,
           "eps_actual": 0.31,
           "eps_surprise": 26.58,
@@ -110,7 +110,7 @@
           "revenue_surprise": -0.69,
           "price_reaction": 6.83,
           "mega_cap_override": false,
-          "cmp": 4.44,
+          "cmp": 4.34,
           "ah_bmo_move": null
         },
         {
@@ -118,7 +118,7 @@
           "company": "United Natural Foods Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 3326.34,
+          "market_cap": 3326.940659075564,
           "eps_estimate": 0.6574,
           "eps_actual": 0.81,
           "eps_surprise": 23.21,
@@ -127,7 +127,7 @@
           "revenue_surprise": -0.33,
           "price_reaction": 13.85,
           "mega_cap_override": false,
-          "cmp": 55.39,
+          "cmp": 55.4,
           "ah_bmo_move": null
         },
         {
@@ -135,16 +135,16 @@
           "company": "Braze Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 5350.5,
+          "market_cap": 5341.32269742449,
           "eps_estimate": 0.1402,
           "eps_actual": 0.17,
           "eps_surprise": 21.26,
           "revenue_estimate": 229.8734,
           "revenue_actual": 236.726,
           "revenue_surprise": 2.98,
-          "price_reaction": null,
+          "price_reaction": -0.17,
           "mega_cap_override": false,
-          "cmp": 46.64,
+          "cmp": 46.56,
           "ah_bmo_move": null
         }
       ]
