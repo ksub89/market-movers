@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:00:37.883481-05:00",
+  "generated_at": "2026-12-14T07:00:29.425345-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -11,7 +11,7 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 308038.93440838077,
+          "market_cap": 307942.8166937754,
           "eps_estimate": 1.8876,
           "eps_actual": null,
           "eps_surprise": null,
@@ -20,7 +20,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 99.05,
+          "cmp": 99.02,
           "ah_bmo_move": null
         }
       ]
@@ -37,7 +37,7 @@
           "company": "Planet Labs PBC",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4324.812988932711,
+          "market_cap": 4346.508878120105,
           "eps_estimate": -0.025,
           "eps_actual": 0.01,
           "eps_surprise": 140.0,
@@ -46,7 +46,7 @@
           "revenue_surprise": 2.79,
           "price_reaction": -4.13,
           "mega_cap_override": false,
-          "cmp": 11.78,
+          "cmp": 11.84,
           "ah_bmo_move": -16.42
         },
         {
@@ -88,7 +88,7 @@
           "company": "Stitch Fix Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 440.18432967857234,
+          "market_cap": 437.527445646266,
           "eps_estimate": -0.0762,
           "eps_actual": -0.03,
           "eps_surprise": 60.63,
@@ -97,7 +97,7 @@
           "revenue_surprise": 1.12,
           "price_reaction": 55.41,
           "mega_cap_override": false,
-          "cmp": 3.48,
+          "cmp": 3.46,
           "ah_bmo_move": null
         },
         {
@@ -105,7 +105,7 @@
           "company": "Duluth Holdings Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 113.63,
+          "market_cap": 114.07463589615763,
           "eps_estimate": -0.315,
           "eps_actual": -0.22,
           "eps_surprise": 30.16,
@@ -114,7 +114,7 @@
           "revenue_surprise": 2.3,
           "price_reaction": -23.54,
           "mega_cap_override": false,
-          "cmp": 2.99,
+          "cmp": 3.0,
           "ah_bmo_move": null
         },
         {
@@ -122,7 +122,7 @@
           "company": "Costco Wholesale Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 464238.0526865908,
+          "market_cap": 464198.071591077,
           "eps_estimate": 4.9467,
           "eps_actual": 5.66,
           "eps_surprise": 14.42,
@@ -131,7 +131,7 @@
           "revenue_surprise": 1.16,
           "price_reaction": -1.64,
           "mega_cap_override": true,
-          "cmp": 1046.05,
+          "cmp": 1045.96,
           "ah_bmo_move": null
         }
       ]
@@ -229,7 +229,7 @@
           "company": "Broadcom Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1664815.3627681185,
+          "market_cap": 1668001.8131507712,
           "eps_estimate": 3.8291,
           "eps_actual": 3.91,
           "eps_surprise": 2.11,
@@ -238,7 +238,7 @@
           "revenue_surprise": 1.58,
           "price_reaction": 1.99,
           "mega_cap_override": true,
-          "cmp": 348.75,
+          "cmp": 349.42,
           "ah_bmo_move": 4.26
         }
       ]
