@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:01:23.918378-05:00",
+  "generated_at": "2026-12-13T21:00:28.854173-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -15,16 +15,16 @@
           "company": "Planet Labs PBC",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 3893.172530651255,
+          "market_cap": 4350.18,
           "eps_estimate": -0.025,
           "eps_actual": 0.01,
           "eps_surprise": 140.0,
           "revenue_estimate": 104.1684,
           "revenue_actual": 107.07,
           "revenue_surprise": 2.79,
-          "price_reaction": -13.43,
+          "price_reaction": -4.13,
           "mega_cap_override": false,
-          "cmp": 10.7,
+          "cmp": 11.85,
           "ah_bmo_move": -16.42
         },
         {
@@ -32,7 +32,7 @@
           "company": "Vera Bradley Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 176.15066335149083,
+          "market_cap": 167.86,
           "eps_estimate": -0.2,
           "eps_actual": -0.05,
           "eps_surprise": 75.0,
@@ -41,7 +41,7 @@
           "revenue_surprise": 14.74,
           "price_reaction": 15.5,
           "mega_cap_override": false,
-          "cmp": 6.14,
+          "cmp": 5.85,
           "ah_bmo_move": null
         },
         {
@@ -49,16 +49,16 @@
           "company": "Lakeland Industries Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 82.92969027741084,
+          "market_cap": 72.4,
           "eps_estimate": -0.0325,
           "eps_actual": -0.0095,
           "eps_surprise": 70.77,
           "revenue_estimate": 50.0368,
           "revenue_actual": 48.375,
           "revenue_surprise": -3.32,
-          "price_reaction": 5.43,
+          "price_reaction": -7.95,
           "mega_cap_override": false,
-          "cmp": 8.35,
+          "cmp": 7.29,
           "ah_bmo_move": null
         },
         {
@@ -66,16 +66,16 @@
           "company": "Stitch Fix Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 337.2174096573485,
+          "market_cap": 436.49,
           "eps_estimate": -0.0762,
           "eps_actual": -0.03,
           "eps_surprise": 60.63,
           "revenue_estimate": 325.7664,
           "revenue_actual": 329.41,
           "revenue_surprise": 1.12,
-          "price_reaction": 20.12,
+          "price_reaction": 55.41,
           "mega_cap_override": false,
-          "cmp": 2.67,
+          "cmp": 3.45,
           "ah_bmo_move": null
         },
         {
@@ -83,7 +83,7 @@
           "company": "Duluth Holdings Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 117.43027512788915,
+          "market_cap": 113.63,
           "eps_estimate": -0.315,
           "eps_actual": -0.22,
           "eps_surprise": 30.16,
@@ -92,7 +92,7 @@
           "revenue_surprise": 2.3,
           "price_reaction": -23.54,
           "mega_cap_override": false,
-          "cmp": 3.09,
+          "cmp": 2.99,
           "ah_bmo_move": null
         },
         {
@@ -100,16 +100,16 @@
           "company": "Costco Wholesale Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 473041.463811231,
+          "market_cap": 465493.99,
           "eps_estimate": 4.9467,
           "eps_actual": 5.66,
           "eps_surprise": 14.42,
           "revenue_estimate": 74897.0496,
           "revenue_actual": 75767.0,
           "revenue_surprise": 1.16,
-          "price_reaction": -0.04,
+          "price_reaction": -1.64,
           "mega_cap_override": true,
-          "cmp": 1065.86,
+          "cmp": 1048.88,
           "ah_bmo_move": null
         }
       ]
@@ -122,7 +122,7 @@
           "company": "Frequency Electronics Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 880.3312864646114,
+          "market_cap": 905.47,
           "eps_estimate": 0.2,
           "eps_actual": 0.46,
           "eps_surprise": 130.0,
@@ -131,7 +131,7 @@
           "revenue_surprise": 25.35,
           "price_reaction": 29.45,
           "mega_cap_override": false,
-          "cmp": 78.09,
+          "cmp": 80.32,
           "ah_bmo_move": null
         },
         {
@@ -139,7 +139,7 @@
           "company": "Perma-Pipe International Holdings Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 271.75,
+          "market_cap": 267.41,
           "eps_estimate": 0.51,
           "eps_actual": 0.91,
           "eps_surprise": 78.43,
@@ -148,7 +148,7 @@
           "revenue_surprise": 11.48,
           "price_reaction": 25.85,
           "mega_cap_override": false,
-          "cmp": 33.16,
+          "cmp": 32.63,
           "ah_bmo_move": null
         },
         {
@@ -156,7 +156,7 @@
           "company": "Skillsoft Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 17.16392915107869,
+          "market_cap": 16.34,
           "eps_estimate": 1.34,
           "eps_actual": 2.13,
           "eps_surprise": 58.96,
@@ -165,7 +165,7 @@
           "revenue_surprise": 0.7,
           "price_reaction": 12.0,
           "mega_cap_override": false,
-          "cmp": 1.87,
+          "cmp": 1.78,
           "ah_bmo_move": null
         },
         {
@@ -173,7 +173,7 @@
           "company": "Cognyte Software Ltd",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 574.5154893831724,
+          "market_cap": 574.87,
           "eps_estimate": 0.1175,
           "eps_actual": 0.18,
           "eps_surprise": 53.19,
@@ -182,7 +182,7 @@
           "revenue_surprise": 0.39,
           "price_reaction": 3.47,
           "mega_cap_override": false,
-          "cmp": 7.78,
+          "cmp": 7.77,
           "ah_bmo_move": null
         },
         {
@@ -190,7 +190,7 @@
           "company": "Sportsman's Warehouse Holdings Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 54.1322623982664,
+          "market_cap": 54.92,
           "eps_estimate": 0.1,
           "eps_actual": 0.13,
           "eps_surprise": 30.0,
@@ -199,7 +199,7 @@
           "revenue_surprise": -1.52,
           "price_reaction": -15.95,
           "mega_cap_override": false,
-          "cmp": 1.38,
+          "cmp": 1.4,
           "ah_bmo_move": null
         },
         {
@@ -207,7 +207,7 @@
           "company": "Broadcom Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1562170.3837449984,
+          "market_cap": 1674589.3,
           "eps_estimate": 3.8291,
           "eps_actual": 3.91,
           "eps_surprise": 2.11,
@@ -216,7 +216,7 @@
           "revenue_surprise": 1.58,
           "price_reaction": 1.99,
           "mega_cap_override": true,
-          "cmp": 327.25,
+          "cmp": 350.8,
           "ah_bmo_move": 4.26
         }
       ]
@@ -229,7 +229,7 @@
           "company": "17 Education & Technology Group Inc ADR",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 26.03,
+          "market_cap": 27.0,
           "eps_estimate": -0.003,
           "eps_actual": 0.0015,
           "eps_surprise": 150.0,
@@ -238,7 +238,7 @@
           "revenue_surprise": 6.28,
           "price_reaction": -6.89,
           "mega_cap_override": false,
-          "cmp": 2.4,
+          "cmp": 2.49,
           "ah_bmo_move": null
         },
         {
@@ -246,7 +246,7 @@
           "company": "AeroVironment Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 7028.091049946348,
+          "market_cap": 6902.06,
           "eps_estimate": 0.4168,
           "eps_actual": 0.89,
           "eps_surprise": 113.53,
@@ -255,7 +255,7 @@
           "revenue_surprise": 7.51,
           "price_reaction": 33.84,
           "mega_cap_override": false,
-          "cmp": 138.3,
+          "cmp": 135.82,
           "ah_bmo_move": 14.64
         },
         {
@@ -263,7 +263,7 @@
           "company": "Lululemon Athletica Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 10689.593057857754,
+          "market_cap": 10815.06,
           "eps_estimate": 1.1148,
           "eps_actual": 1.74,
           "eps_surprise": 56.08,
@@ -272,7 +272,7 @@
           "revenue_surprise": 1.08,
           "price_reaction": 3.66,
           "mega_cap_override": false,
-          "cmp": 94.57,
+          "cmp": 95.68,
           "ah_bmo_move": -5.64
         },
         {
@@ -280,7 +280,7 @@
           "company": "Navan Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 8142.22528919288,
+          "market_cap": 8509.02,
           "eps_estimate": 0.1166,
           "eps_actual": 0.16,
           "eps_surprise": 37.22,
@@ -289,7 +289,7 @@
           "revenue_surprise": 7.5,
           "price_reaction": 17.7,
           "mega_cap_override": false,
-          "cmp": 31.24,
+          "cmp": 32.21,
           "ah_bmo_move": 12.07
         },
         {
@@ -297,7 +297,7 @@
           "company": "Designer Brands Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 194.03173968219636,
+          "market_cap": 190.45,
           "eps_estimate": 0.2449,
           "eps_actual": 0.31,
           "eps_surprise": 26.58,
@@ -306,7 +306,7 @@
           "revenue_surprise": -0.69,
           "price_reaction": 6.83,
           "mega_cap_override": false,
-          "cmp": 3.79,
+          "cmp": 3.72,
           "ah_bmo_move": null
         },
         {
@@ -314,7 +314,7 @@
           "company": "United Natural Foods Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 3384.033750420918,
+          "market_cap": 3310.77,
           "eps_estimate": 0.6574,
           "eps_actual": 0.81,
           "eps_surprise": 23.21,
@@ -323,7 +323,7 @@
           "revenue_surprise": -0.33,
           "price_reaction": 13.85,
           "mega_cap_override": false,
-          "cmp": 56.35,
+          "cmp": 55.13,
           "ah_bmo_move": null
         },
         {
@@ -331,7 +331,7 @@
           "company": "Braze Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 5337.88,
+          "market_cap": 5340.18,
           "eps_estimate": 0.1402,
           "eps_actual": 0.17,
           "eps_surprise": 21.26,
@@ -340,7 +340,7 @@
           "revenue_surprise": 2.98,
           "price_reaction": 0.15,
           "mega_cap_override": false,
-          "cmp": 46.53,
+          "cmp": 46.55,
           "ah_bmo_move": null
         }
       ]
