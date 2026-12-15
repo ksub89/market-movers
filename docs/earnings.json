@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-14T21:00:28.652043-05:00",
+  "generated_at": "2026-12-15T06:00:28.273458-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
+    {
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "ticker": "EH",
+          "company": "EHang Holdings Ltd ADR",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 193.99384908444426,
+          "eps_estimate": -0.3672,
+          "eps_actual": -0.13747714198371452,
+          "eps_surprise": 62.56,
+          "revenue_estimate": 21.6238,
+          "revenue_actual": null,
+          "revenue_surprise": null,
+          "price_reaction": 1.57,
+          "mega_cap_override": false,
+          "cmp": 2.56,
+          "ah_bmo_move": null
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "entries": [
@@ -28,16 +50,16 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 306639.45004388585,
+          "market_cap": 319738.06224869523,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
           "revenue_estimate": 21318.853,
           "revenue_actual": 22089.0,
           "revenue_surprise": 3.61,
-          "price_reaction": null,
+          "price_reaction": 1.98,
           "mega_cap_override": true,
-          "cmp": 98.6,
+          "cmp": 100.55,
           "ah_bmo_move": 2.65
         }
       ]
@@ -72,7 +94,7 @@
           "company": "Planet Labs PBC",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4324.482496938183,
+          "market_cap": 4351.058332904396,
           "eps_estimate": -0.025,
           "eps_actual": 0.01,
           "eps_surprise": 140.0,
@@ -81,7 +103,7 @@
           "revenue_surprise": 2.79,
           "price_reaction": -4.13,
           "mega_cap_override": false,
-          "cmp": 11.78,
+          "cmp": 11.85,
           "ah_bmo_move": null
         },
         {
@@ -89,7 +111,7 @@
           "company": "Vera Bradley Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 161.8342552174341,
+          "market_cap": 161.83,
           "eps_estimate": -0.2,
           "eps_actual": -0.05,
           "eps_surprise": 75.0,
@@ -106,7 +128,7 @@
           "company": "Stitch Fix Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 402.32991592877266,
+          "market_cap": 390.94328282058467,
           "eps_estimate": -0.0762,
           "eps_actual": -0.03,
           "eps_surprise": 60.63,
@@ -115,7 +137,7 @@
           "revenue_surprise": 1.12,
           "price_reaction": 55.41,
           "mega_cap_override": false,
-          "cmp": 3.18,
+          "cmp": 3.09,
           "ah_bmo_move": null
         },
         {
@@ -123,7 +145,7 @@
           "company": "Duluth Holdings Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 104.12916390990202,
+          "market_cap": 104.12,
           "eps_estimate": -0.315,
           "eps_actual": -0.22,
           "eps_surprise": 30.16,
@@ -140,7 +162,7 @@
           "company": "Costco Wholesale Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 460026.38557624887,
+          "market_cap": 461996.8404336195,
           "eps_estimate": 4.9467,
           "eps_actual": 5.66,
           "eps_surprise": 14.42,
@@ -149,114 +171,7 @@
           "revenue_surprise": 1.16,
           "price_reaction": -1.64,
           "mega_cap_override": true,
-          "cmp": 1036.56,
-          "ah_bmo_move": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "entries": [
-        {
-          "ticker": "FEIM",
-          "company": "Frequency Electronics Inc",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 944.3627882046065,
-          "eps_estimate": 0.2,
-          "eps_actual": 0.46,
-          "eps_surprise": 130.0,
-          "revenue_estimate": 18.425,
-          "revenue_actual": 23.095,
-          "revenue_surprise": 25.35,
-          "price_reaction": 29.45,
-          "mega_cap_override": false,
-          "cmp": 83.77,
-          "ah_bmo_move": null
-        },
-        {
-          "ticker": "PPIH",
-          "company": "Perma-Pipe International Holdings Inc",
-          "session": "BMO",
-          "report_time": "08:30",
-          "market_cap": 260.52601491110516,
-          "eps_estimate": 0.51,
-          "eps_actual": 0.91,
-          "eps_surprise": 78.43,
-          "revenue_estimate": 64.0,
-          "revenue_actual": 71.348,
-          "revenue_surprise": 11.48,
-          "price_reaction": 25.85,
-          "mega_cap_override": false,
-          "cmp": 31.79,
-          "ah_bmo_move": null
-        },
-        {
-          "ticker": "SKIL",
-          "company": "Skillsoft Corp",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 17.80876485645795,
-          "eps_estimate": 1.34,
-          "eps_actual": 2.13,
-          "eps_surprise": 58.96,
-          "revenue_estimate": 96.0,
-          "revenue_actual": 96.668,
-          "revenue_surprise": 0.7,
-          "price_reaction": 12.0,
-          "mega_cap_override": false,
-          "cmp": 1.94,
-          "ah_bmo_move": null
-        },
-        {
-          "ticker": "CGNT",
-          "company": "Cognyte Software Ltd",
-          "session": "BMO",
-          "report_time": "08:30",
-          "market_cap": 564.5119918347314,
-          "eps_estimate": 0.1175,
-          "eps_actual": 0.18,
-          "eps_surprise": 53.19,
-          "revenue_estimate": 112.859,
-          "revenue_actual": 113.301,
-          "revenue_surprise": 0.39,
-          "price_reaction": 3.47,
-          "mega_cap_override": false,
-          "cmp": 7.63,
-          "ah_bmo_move": null
-        },
-        {
-          "ticker": "SPWH",
-          "company": "Sportsman's Warehouse Holdings Inc",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 54.52771465314652,
-          "eps_estimate": 0.1,
-          "eps_actual": 0.13,
-          "eps_surprise": 30.0,
-          "revenue_estimate": 332.1914,
-          "revenue_actual": 327.129,
-          "revenue_surprise": -1.52,
-          "price_reaction": -15.95,
-          "mega_cap_override": false,
-          "cmp": 1.39,
-          "ah_bmo_move": null
-        },
-        {
-          "ticker": "AVGO",
-          "company": "Broadcom Inc",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 1661796.0069124578,
-          "eps_estimate": 3.8291,
-          "eps_actual": 3.91,
-          "eps_surprise": 2.11,
-          "revenue_estimate": 34889.4744,
-          "revenue_actual": 35442.0,
-          "revenue_surprise": 1.58,
-          "price_reaction": 1.99,
-          "mega_cap_override": true,
-          "cmp": 348.12,
+          "cmp": 1041.0,
           "ah_bmo_move": null
         }
       ]
