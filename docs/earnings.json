@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:00:28.273458-05:00",
+  "generated_at": "2026-12-15T07:00:26.487373-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -11,16 +11,16 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 193.99384908444426,
+          "market_cap": 197.06348632678902,
           "eps_estimate": -0.3672,
           "eps_actual": -0.13747714198371452,
           "eps_surprise": 62.56,
           "revenue_estimate": 21.6238,
           "revenue_actual": null,
           "revenue_surprise": null,
-          "price_reaction": 1.57,
+          "price_reaction": 3.17,
           "mega_cap_override": false,
-          "cmp": 2.56,
+          "cmp": 2.6,
           "ah_bmo_move": null
         }
       ]
@@ -33,16 +33,16 @@
           "company": "Electrovaya Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 155.49999475479126,
+          "market_cap": 140.9999966621399,
           "eps_estimate": 0.009,
           "eps_actual": 0.016,
           "eps_surprise": 77.78,
           "revenue_estimate": 19.0867,
           "revenue_actual": 19.2,
           "revenue_surprise": 0.59,
-          "price_reaction": null,
+          "price_reaction": -9.32,
           "mega_cap_override": false,
-          "cmp": 3.11,
+          "cmp": 2.82,
           "ah_bmo_move": null
         },
         {
@@ -50,16 +50,16 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 319738.06224869523,
+          "market_cap": 317353.1439054995,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
           "revenue_estimate": 21318.853,
           "revenue_actual": 22089.0,
           "revenue_surprise": 3.61,
-          "price_reaction": 1.98,
+          "price_reaction": 1.22,
           "mega_cap_override": true,
-          "cmp": 100.55,
+          "cmp": 99.8,
           "ah_bmo_move": 2.65
         }
       ]
@@ -94,7 +94,7 @@
           "company": "Planet Labs PBC",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4351.058332904396,
+          "market_cap": 4346.506368463981,
           "eps_estimate": -0.025,
           "eps_actual": 0.01,
           "eps_surprise": 140.0,
@@ -103,7 +103,7 @@
           "revenue_surprise": 2.79,
           "price_reaction": -4.13,
           "mega_cap_override": false,
-          "cmp": 11.85,
+          "cmp": 11.84,
           "ah_bmo_move": null
         },
         {
@@ -128,7 +128,7 @@
           "company": "Stitch Fix Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 390.94328282058467,
+          "market_cap": 403.59518744610745,
           "eps_estimate": -0.0762,
           "eps_actual": -0.03,
           "eps_surprise": 60.63,
@@ -137,7 +137,7 @@
           "revenue_surprise": 1.12,
           "price_reaction": 55.41,
           "mega_cap_override": false,
-          "cmp": 3.09,
+          "cmp": 3.19,
           "ah_bmo_move": null
         },
         {
@@ -162,7 +162,7 @@
           "company": "Costco Wholesale Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 461996.8404336195,
+          "market_cap": 460665.4374352517,
           "eps_estimate": 4.9467,
           "eps_actual": 5.66,
           "eps_surprise": 14.42,
@@ -171,7 +171,7 @@
           "revenue_surprise": 1.16,
           "price_reaction": -1.64,
           "mega_cap_override": true,
-          "cmp": 1041.0,
+          "cmp": 1038.0,
           "ah_bmo_move": null
         }
       ]
