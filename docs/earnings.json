@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:00:26.487373-05:00",
+  "generated_at": "2026-12-15T08:00:27.227905-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -11,16 +11,33 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 197.06348632678902,
+          "market_cap": 196.30555053594037,
           "eps_estimate": -0.3672,
           "eps_actual": -0.13747714198371452,
           "eps_surprise": 62.56,
           "revenue_estimate": 21.6238,
           "revenue_actual": null,
           "revenue_surprise": null,
-          "price_reaction": 3.17,
+          "price_reaction": 2.78,
           "mega_cap_override": false,
-          "cmp": 2.6,
+          "cmp": 2.59,
+          "ah_bmo_move": null
+        },
+        {
+          "ticker": "VNCE",
+          "company": "Vince Holding Corp",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 97.34536292894654,
+          "eps_estimate": 0.355,
+          "eps_actual": 0.48,
+          "eps_surprise": 35.21,
+          "revenue_estimate": 90.7,
+          "revenue_actual": 98.153,
+          "revenue_surprise": 8.22,
+          "price_reaction": -5.76,
+          "mega_cap_override": false,
+          "cmp": 7.52,
           "ah_bmo_move": null
         }
       ]
@@ -33,16 +50,16 @@
           "company": "Electrovaya Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 140.9999966621399,
+          "market_cap": 141.49999618530273,
           "eps_estimate": 0.009,
           "eps_actual": 0.016,
           "eps_surprise": 77.78,
           "revenue_estimate": 19.0867,
           "revenue_actual": 19.2,
           "revenue_surprise": 0.59,
-          "price_reaction": -9.32,
+          "price_reaction": -9.0,
           "mega_cap_override": false,
-          "cmp": 2.82,
+          "cmp": 2.83,
           "ah_bmo_move": null
         },
         {
@@ -50,16 +67,16 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 317353.1439054995,
+          "market_cap": 327878.57576339715,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
           "revenue_estimate": 21318.853,
           "revenue_actual": 22089.0,
           "revenue_surprise": 3.61,
-          "price_reaction": 1.22,
+          "price_reaction": 4.57,
           "mega_cap_override": true,
-          "cmp": 99.8,
+          "cmp": 103.11,
           "ah_bmo_move": 2.65
         }
       ]
@@ -72,7 +89,7 @@
           "company": "Vizsla Silver Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1068.730596613884,
+          "market_cap": 1115.5630362129211,
           "eps_estimate": -0.0306,
           "eps_actual": 0.02,
           "eps_surprise": 165.36,
@@ -81,7 +98,7 @@
           "revenue_surprise": null,
           "price_reaction": -3.53,
           "mega_cap_override": false,
-          "cmp": 3.01,
+          "cmp": 3.14,
           "ah_bmo_move": null
         }
       ]
@@ -94,7 +111,7 @@
           "company": "Planet Labs PBC",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 4346.506368463981,
+          "market_cap": 4364.861617167757,
           "eps_estimate": -0.025,
           "eps_actual": 0.01,
           "eps_surprise": 140.0,
@@ -103,7 +120,7 @@
           "revenue_surprise": 2.79,
           "price_reaction": -4.13,
           "mega_cap_override": false,
-          "cmp": 11.84,
+          "cmp": 11.89,
           "ah_bmo_move": null
         },
         {
@@ -162,7 +179,7 @@
           "company": "Costco Wholesale Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 460665.4374352517,
+          "market_cap": 460221.6364357958,
           "eps_estimate": 4.9467,
           "eps_actual": 5.66,
           "eps_surprise": 14.42,
@@ -171,7 +188,7 @@
           "revenue_surprise": 1.16,
           "price_reaction": -1.64,
           "mega_cap_override": true,
-          "cmp": 1038.0,
+          "cmp": 1037.0,
           "ah_bmo_move": null
         }
       ]
