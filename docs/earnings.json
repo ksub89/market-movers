@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:01:11.157779-05:00",
+  "generated_at": "2026-12-16T21:01:16.653980-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -7,20 +7,37 @@
       "date": "2026-12-16",
       "entries": [
         {
+          "ticker": "MBAI",
+          "company": "MBody AI Ltd",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 13.507695254464299,
+          "eps_estimate": -0.02,
+          "eps_actual": -0.01,
+          "eps_surprise": 50.0,
+          "revenue_estimate": 1.08,
+          "revenue_actual": 1.5814,
+          "revenue_surprise": 46.43,
+          "price_reaction": -9.1,
+          "mega_cap_override": false,
+          "cmp": 0.88,
+          "ah_bmo_move": null
+        },
+        {
           "ticker": "JBL",
           "company": "Jabil Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 29032.214994969407,
+          "market_cap": 29501.288469610758,
           "eps_estimate": 4.05,
           "eps_actual": 4.96,
           "eps_surprise": 22.47,
           "revenue_estimate": 11011.9405,
           "revenue_actual": 12546.0,
           "revenue_surprise": 13.93,
-          "price_reaction": 19.06,
+          "price_reaction": 20.99,
           "mega_cap_override": false,
-          "cmp": 282.85,
+          "cmp": 287.42,
           "ah_bmo_move": 13.66
         }
       ]
@@ -33,16 +50,16 @@
           "company": "Genasys Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 66.94985353999432,
+          "market_cap": 56.01926498533068,
           "eps_estimate": 0.0467,
           "eps_actual": 0.161,
           "eps_surprise": 244.75,
           "revenue_estimate": 18.3333,
           "revenue_actual": 21.384,
           "revenue_surprise": 16.64,
-          "price_reaction": 8.09,
+          "price_reaction": -9.56,
           "mega_cap_override": false,
-          "cmp": 1.47,
+          "cmp": 1.23,
           "ah_bmo_move": null
         },
         {
@@ -50,7 +67,7 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 174.32920534631037,
+          "market_cap": 163.71787231195765,
           "eps_estimate": -0.3672,
           "eps_actual": -0.0749,
           "eps_surprise": 79.6,
@@ -59,7 +76,7 @@
           "revenue_surprise": -30.11,
           "price_reaction": -6.94,
           "mega_cap_override": false,
-          "cmp": 2.3,
+          "cmp": 2.16,
           "ah_bmo_move": null
         },
         {
@@ -67,7 +84,7 @@
           "company": "Vince Holding Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 100.32,
+          "market_cap": 93.20051366006173,
           "eps_estimate": 0.355,
           "eps_actual": 0.48,
           "eps_surprise": 35.21,
@@ -76,7 +93,7 @@
           "revenue_surprise": 8.22,
           "price_reaction": -2.88,
           "mega_cap_override": false,
-          "cmp": 7.75,
+          "cmp": 7.2,
           "ah_bmo_move": null
         },
         {
@@ -84,16 +101,16 @@
           "company": "Worthington Enterprises Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 3054.0994904252857,
+          "market_cap": 3199.4153642379088,
           "eps_estimate": 0.7095,
           "eps_actual": 0.9,
           "eps_surprise": 26.85,
           "revenue_estimate": 355.9853,
           "revenue_actual": 381.061,
           "revenue_surprise": 7.04,
-          "price_reaction": 14.18,
+          "price_reaction": 19.61,
           "mega_cap_override": false,
-          "cmp": 62.0,
+          "cmp": 64.95,
           "ah_bmo_move": 11.01
         }
       ]
@@ -106,7 +123,7 @@
           "company": "Electrovaya Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 169.0000057220459,
+          "market_cap": 165.49999713897705,
           "eps_estimate": 0.009,
           "eps_actual": 0.016,
           "eps_surprise": 77.78,
@@ -115,7 +132,7 @@
           "revenue_surprise": 0.59,
           "price_reaction": 9.65,
           "mega_cap_override": false,
-          "cmp": 3.38,
+          "cmp": 3.31,
           "ah_bmo_move": null
         },
         {
@@ -123,7 +140,7 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 355352.8273490129,
+          "market_cap": 357483.34854501626,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
@@ -132,7 +149,7 @@
           "revenue_surprise": 3.61,
           "price_reaction": 9.86,
           "mega_cap_override": true,
-          "cmp": 111.75,
+          "cmp": 112.42,
           "ah_bmo_move": 2.65
         }
       ]
@@ -145,7 +162,7 @@
           "company": "Vizsla Silver Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1065.18,
+          "market_cap": 1122.628533987999,
           "eps_estimate": -0.0306,
           "eps_actual": 0.02,
           "eps_surprise": 165.36,
@@ -154,7 +171,7 @@
           "revenue_surprise": null,
           "price_reaction": -3.53,
           "mega_cap_override": false,
-          "cmp": 3.0,
+          "cmp": 3.15,
           "ah_bmo_move": null
         }
       ]
