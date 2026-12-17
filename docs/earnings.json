@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-16T21:01:16.653980-05:00",
+  "generated_at": "2026-12-17T06:01:26.545545-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
+    {
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "ticker": "ACN",
+          "company": "Accenture plc",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 128073.73256091945,
+          "eps_estimate": 3.9378,
+          "eps_actual": null,
+          "eps_surprise": null,
+          "revenue_estimate": 19327.5182,
+          "revenue_actual": null,
+          "revenue_surprise": null,
+          "price_reaction": -1.77,
+          "mega_cap_override": true,
+          "cmp": 216.99,
+          "ah_bmo_move": null
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology Inc",
+          "session": "AMC",
+          "report_time": "16:30",
+          "market_cap": 1058692.225492062,
+          "eps_estimate": 38.4958,
+          "eps_actual": null,
+          "eps_surprise": null,
+          "revenue_estimate": 62280.0877,
+          "revenue_actual": null,
+          "revenue_surprise": null,
+          "price_reaction": null,
+          "mega_cap_override": true,
+          "cmp": 826.5,
+          "ah_bmo_move": null
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "entries": [
@@ -11,7 +50,7 @@
           "company": "MBody AI Ltd",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 13.507695254464299,
+          "market_cap": 13.5,
           "eps_estimate": -0.02,
           "eps_actual": -0.01,
           "eps_surprise": 50.0,
@@ -28,7 +67,7 @@
           "company": "Jabil Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 29501.288469610758,
+          "market_cap": 30255.70427570659,
           "eps_estimate": 4.05,
           "eps_actual": 4.96,
           "eps_surprise": 22.47,
@@ -37,7 +76,7 @@
           "revenue_surprise": 13.93,
           "price_reaction": 20.99,
           "mega_cap_override": false,
-          "cmp": 287.42,
+          "cmp": 294.77,
           "ah_bmo_move": 13.66
         }
       ]
@@ -50,7 +89,7 @@
           "company": "Genasys Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 56.01926498533068,
+          "market_cap": 57.38634013918218,
           "eps_estimate": 0.0467,
           "eps_actual": 0.161,
           "eps_surprise": 244.75,
@@ -59,7 +98,7 @@
           "revenue_surprise": 16.64,
           "price_reaction": -9.56,
           "mega_cap_override": false,
-          "cmp": 1.23,
+          "cmp": 1.26,
           "ah_bmo_move": null
         },
         {
@@ -67,7 +106,7 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 163.71787231195765,
+          "market_cap": 162.96203779000555,
           "eps_estimate": -0.3672,
           "eps_actual": -0.0749,
           "eps_surprise": 79.6,
@@ -76,7 +115,7 @@
           "revenue_surprise": -30.11,
           "price_reaction": -6.94,
           "mega_cap_override": false,
-          "cmp": 2.16,
+          "cmp": 2.15,
           "ah_bmo_move": null
         },
         {
@@ -84,7 +123,7 @@
           "company": "Vince Holding Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 93.20051366006173,
+          "market_cap": 93.23,
           "eps_estimate": 0.355,
           "eps_actual": 0.48,
           "eps_surprise": 35.21,
@@ -101,7 +140,7 @@
           "company": "Worthington Enterprises Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 3199.4153642379088,
+          "market_cap": 3199.42,
           "eps_estimate": 0.7095,
           "eps_actual": 0.9,
           "eps_surprise": 26.85,
@@ -140,7 +179,7 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 357483.34854501626,
+          "market_cap": 363202.63521976146,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
@@ -149,30 +188,8 @@
           "revenue_surprise": 3.61,
           "price_reaction": 9.86,
           "mega_cap_override": true,
-          "cmp": 112.42,
+          "cmp": 115.69,
           "ah_bmo_move": 2.65
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "entries": [
-        {
-          "ticker": "VZLA",
-          "company": "Vizsla Silver Corp",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 1122.628533987999,
-          "eps_estimate": -0.0306,
-          "eps_actual": 0.02,
-          "eps_surprise": 165.36,
-          "revenue_estimate": null,
-          "revenue_actual": 0.0,
-          "revenue_surprise": null,
-          "price_reaction": -3.53,
-          "mega_cap_override": false,
-          "cmp": 3.15,
-          "ah_bmo_move": null
         }
       ]
     }
