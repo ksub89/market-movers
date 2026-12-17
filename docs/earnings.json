@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:01:17.981278-05:00",
+  "generated_at": "2026-12-17T08:01:20.598886-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -11,16 +11,16 @@
           "company": "Carmax Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 7430.518175109586,
+          "market_cap": 7593.93664315891,
           "eps_estimate": 0.4199,
           "eps_actual": 0.76,
           "eps_surprise": 81.0,
           "revenue_estimate": 6692.9108,
           "revenue_actual": 6680.3,
           "revenue_surprise": -0.19,
-          "price_reaction": 5.93,
+          "price_reaction": 8.26,
           "mega_cap_override": false,
-          "cmp": 52.35,
+          "cmp": 53.5,
           "ah_bmo_move": null
         },
         {
@@ -28,16 +28,16 @@
           "company": "Accenture plc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 135622.7538896264,
+          "market_cap": 138408.6341547273,
           "eps_estimate": 3.9378,
           "eps_actual": null,
           "eps_surprise": null,
           "revenue_estimate": 19327.5182,
           "revenue_actual": 19436.395,
           "revenue_surprise": 0.56,
-          "price_reaction": 4.02,
+          "price_reaction": 6.16,
           "mega_cap_override": true,
-          "cmp": 229.78,
+          "cmp": 234.5,
           "ah_bmo_move": null
         },
         {
@@ -45,7 +45,7 @@
           "company": "Micron Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1049307.3331402182,
+          "market_cap": 1054157.7461019089,
           "eps_estimate": 38.4958,
           "eps_actual": null,
           "eps_surprise": null,
@@ -54,7 +54,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 819.17,
+          "cmp": 822.96,
           "ah_bmo_move": null
         }
       ]
@@ -106,7 +106,7 @@
           "company": "Genasys Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 56.91722774440134,
+          "market_cap": 55.109106573878556,
           "eps_estimate": 0.0467,
           "eps_actual": 0.161,
           "eps_surprise": 244.75,
@@ -115,7 +115,7 @@
           "revenue_surprise": 16.64,
           "price_reaction": -9.56,
           "mega_cap_override": false,
-          "cmp": 1.25,
+          "cmp": 1.21,
           "ah_bmo_move": null
         },
         {
@@ -123,7 +123,7 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 165.9938866299833,
+          "market_cap": 167.5098110499722,
           "eps_estimate": -0.3672,
           "eps_actual": -0.0749,
           "eps_surprise": 79.6,
@@ -132,7 +132,7 @@
           "revenue_surprise": -30.11,
           "price_reaction": -6.94,
           "mega_cap_override": false,
-          "cmp": 2.19,
+          "cmp": 2.21,
           "ah_bmo_move": null
         },
         {
@@ -157,7 +157,7 @@
           "company": "Worthington Enterprises Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 3185.135005956684,
+          "market_cap": 3177.253267070169,
           "eps_estimate": 0.7095,
           "eps_actual": 0.9,
           "eps_surprise": 26.85,
@@ -166,7 +166,7 @@
           "revenue_surprise": 7.04,
           "price_reaction": 19.61,
           "mega_cap_override": false,
-          "cmp": 64.66,
+          "cmp": 64.5,
           "ah_bmo_move": 11.01
         }
       ]
@@ -196,7 +196,7 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 363250.9705172922,
+          "market_cap": 364651.16121256206,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
@@ -205,7 +205,7 @@
           "revenue_surprise": 3.61,
           "price_reaction": 9.86,
           "mega_cap_override": true,
-          "cmp": 115.71,
+          "cmp": 116.15,
           "ah_bmo_move": 2.65
         }
       ]
