@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:01:26.545545-05:00",
+  "generated_at": "2026-12-17T07:01:17.981278-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -7,20 +7,37 @@
       "date": "2026-12-17",
       "entries": [
         {
+          "ticker": "KMX",
+          "company": "Carmax Inc",
+          "session": "BMO",
+          "report_time": "08:30",
+          "market_cap": 7430.518175109586,
+          "eps_estimate": 0.4199,
+          "eps_actual": 0.76,
+          "eps_surprise": 81.0,
+          "revenue_estimate": 6692.9108,
+          "revenue_actual": 6680.3,
+          "revenue_surprise": -0.19,
+          "price_reaction": 5.93,
+          "mega_cap_override": false,
+          "cmp": 52.35,
+          "ah_bmo_move": null
+        },
+        {
           "ticker": "ACN",
           "company": "Accenture plc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 128073.73256091945,
+          "market_cap": 135622.7538896264,
           "eps_estimate": 3.9378,
           "eps_actual": null,
           "eps_surprise": null,
           "revenue_estimate": 19327.5182,
-          "revenue_actual": null,
-          "revenue_surprise": null,
-          "price_reaction": -1.77,
+          "revenue_actual": 19436.395,
+          "revenue_surprise": 0.56,
+          "price_reaction": 4.02,
           "mega_cap_override": true,
-          "cmp": 216.99,
+          "cmp": 229.78,
           "ah_bmo_move": null
         },
         {
@@ -28,7 +45,7 @@
           "company": "Micron Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1058692.225492062,
+          "market_cap": 1049307.3331402182,
           "eps_estimate": 38.4958,
           "eps_actual": null,
           "eps_surprise": null,
@@ -37,7 +54,7 @@
           "revenue_surprise": null,
           "price_reaction": null,
           "mega_cap_override": true,
-          "cmp": 826.5,
+          "cmp": 819.17,
           "ah_bmo_move": null
         }
       ]
@@ -67,7 +84,7 @@
           "company": "Jabil Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 30255.70427570659,
+          "market_cap": 30074.02952534243,
           "eps_estimate": 4.05,
           "eps_actual": 4.96,
           "eps_surprise": 22.47,
@@ -76,7 +93,7 @@
           "revenue_surprise": 13.93,
           "price_reaction": 20.99,
           "mega_cap_override": false,
-          "cmp": 294.77,
+          "cmp": 293.0,
           "ah_bmo_move": 13.66
         }
       ]
@@ -89,7 +106,7 @@
           "company": "Genasys Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 57.38634013918218,
+          "market_cap": 56.91722774440134,
           "eps_estimate": 0.0467,
           "eps_actual": 0.161,
           "eps_surprise": 244.75,
@@ -98,7 +115,7 @@
           "revenue_surprise": 16.64,
           "price_reaction": -9.56,
           "mega_cap_override": false,
-          "cmp": 1.26,
+          "cmp": 1.25,
           "ah_bmo_move": null
         },
         {
@@ -106,7 +123,7 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 162.96203779000555,
+          "market_cap": 165.9938866299833,
           "eps_estimate": -0.3672,
           "eps_actual": -0.0749,
           "eps_surprise": 79.6,
@@ -115,7 +132,7 @@
           "revenue_surprise": -30.11,
           "price_reaction": -6.94,
           "mega_cap_override": false,
-          "cmp": 2.15,
+          "cmp": 2.19,
           "ah_bmo_move": null
         },
         {
@@ -140,7 +157,7 @@
           "company": "Worthington Enterprises Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 3199.42,
+          "market_cap": 3185.135005956684,
           "eps_estimate": 0.7095,
           "eps_actual": 0.9,
           "eps_surprise": 26.85,
@@ -149,7 +166,7 @@
           "revenue_surprise": 7.04,
           "price_reaction": 19.61,
           "mega_cap_override": false,
-          "cmp": 64.95,
+          "cmp": 64.66,
           "ah_bmo_move": 11.01
         }
       ]
@@ -179,7 +196,7 @@
           "company": "Oracle Corp",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 363202.63521976146,
+          "market_cap": 363250.9705172922,
           "eps_estimate": 1.8876,
           "eps_actual": 2.04,
           "eps_surprise": 8.07,
@@ -188,7 +205,7 @@
           "revenue_surprise": 3.61,
           "price_reaction": 9.86,
           "mega_cap_override": true,
-          "cmp": 115.69,
+          "cmp": 115.71,
           "ah_bmo_move": 2.65
         }
       ]
