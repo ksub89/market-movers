@@ -1,8 +1,12 @@
 {
-  "generated_at": "2026-12-17T21:00:33.310538-05:00",
+  "generated_at": "2026-12-18T06:00:46.871650-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
+    {
+      "date": "2026-12-18",
+      "entries": []
+    },
     {
       "date": "2026-12-17",
       "entries": [
@@ -11,16 +15,16 @@
           "company": "Forward Industries Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 200.64247807450758,
+          "market_cap": 192.24820310723757,
           "eps_estimate": 0.0333,
           "eps_actual": 4.52,
           "eps_surprise": 13473.57,
           "revenue_estimate": 12.4805,
           "revenue_actual": 8.4226,
           "revenue_surprise": -32.51,
-          "price_reaction": null,
+          "price_reaction": -4.18,
           "mega_cap_override": false,
-          "cmp": 2.63,
+          "cmp": 2.52,
           "ah_bmo_move": null
         },
         {
@@ -28,7 +32,7 @@
           "company": "Carmax Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 7989.957020483583,
+          "market_cap": 8167.18977336131,
           "eps_estimate": 0.4199,
           "eps_actual": 0.76,
           "eps_surprise": 81.0,
@@ -37,7 +41,7 @@
           "revenue_surprise": -0.19,
           "price_reaction": 13.9,
           "mega_cap_override": false,
-          "cmp": 56.29,
+          "cmp": 57.54,
           "ah_bmo_move": null
         },
         {
@@ -45,16 +49,16 @@
           "company": "BlackBerry Ltd",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 6874.121322393417,
+          "market_cap": 6539.514401540756,
           "eps_estimate": 0.05,
           "eps_actual": 0.09,
           "eps_surprise": 80.0,
           "revenue_estimate": 148.218,
           "revenue_actual": 163.7,
           "revenue_surprise": 10.45,
-          "price_reaction": null,
+          "price_reaction": -4.87,
           "mega_cap_override": false,
-          "cmp": 11.71,
+          "cmp": 11.14,
           "ah_bmo_move": null
         },
         {
@@ -62,7 +66,7 @@
           "company": "Optical Cable Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 113.71114954951626,
+          "market_cap": 110.10859380125025,
           "eps_estimate": 0.22,
           "eps_actual": 0.35,
           "eps_surprise": 59.09,
@@ -71,7 +75,7 @@
           "revenue_surprise": 6.41,
           "price_reaction": 59.75,
           "mega_cap_override": false,
-          "cmp": 12.86,
+          "cmp": 12.45,
           "ah_bmo_move": 40.99
         },
         {
@@ -79,7 +83,7 @@
           "company": "Innovative Solutions And Support Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 465.02646767675725,
+          "market_cap": 465.02,
           "eps_estimate": 0.2675,
           "eps_actual": 0.31,
           "eps_surprise": 15.89,
@@ -96,16 +100,16 @@
           "company": "Micron Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1101360.1449674917,
+          "market_cap": 1038855.0168867151,
           "eps_estimate": 38.4958,
           "eps_actual": 39.93,
           "eps_surprise": 3.73,
           "revenue_estimate": 62280.0877,
           "revenue_actual": 63613.0,
           "revenue_surprise": 2.14,
-          "price_reaction": null,
+          "price_reaction": -5.68,
           "mega_cap_override": true,
-          "cmp": 859.81,
+          "cmp": 811.01,
           "ah_bmo_move": -6.08
         },
         {
@@ -113,7 +117,7 @@
           "company": "Accenture plc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 126297.13835856317,
+          "market_cap": 129459.70711225165,
           "eps_estimate": 3.9378,
           "eps_actual": 4.02,
           "eps_surprise": 2.09,
@@ -122,7 +126,7 @@
           "revenue_surprise": 0.38,
           "price_reaction": -3.13,
           "mega_cap_override": true,
-          "cmp": 213.98,
+          "cmp": 219.45,
           "ah_bmo_move": null
         }
       ]
@@ -135,7 +139,7 @@
           "company": "MBody AI Ltd",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 13.19624988570132,
+          "market_cap": 13.2,
           "eps_estimate": -0.02,
           "eps_actual": -0.01,
           "eps_surprise": 50.0,
@@ -152,7 +156,7 @@
           "company": "Jabil Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 31613.65561025757,
+          "market_cap": 31305.734740259737,
           "eps_estimate": 4.05,
           "eps_actual": 4.96,
           "eps_surprise": 22.47,
@@ -161,7 +165,7 @@
           "revenue_surprise": 13.93,
           "price_reaction": 20.99,
           "mega_cap_override": false,
-          "cmp": 308.0,
+          "cmp": 305.0,
           "ah_bmo_move": 13.66
         }
       ]
@@ -191,7 +195,7 @@
           "company": "EHang Holdings Ltd ADR",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 167.88878311934715,
+          "market_cap": 171.30086370282044,
           "eps_estimate": -0.3672,
           "eps_actual": -0.0749,
           "eps_surprise": 79.6,
@@ -200,7 +204,7 @@
           "revenue_surprise": -30.11,
           "price_reaction": -6.94,
           "mega_cap_override": false,
-          "cmp": 2.21,
+          "cmp": 2.26,
           "ah_bmo_move": null
         },
         {
@@ -208,7 +212,7 @@
           "company": "Vince Holding Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 91.28771322138344,
+          "market_cap": 91.29,
           "eps_estimate": 0.355,
           "eps_actual": 0.48,
           "eps_surprise": 35.21,
@@ -225,7 +229,7 @@
           "company": "Worthington Enterprises Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 3250.1578484824495,
+          "market_cap": 3265.923112385786,
           "eps_estimate": 0.7095,
           "eps_actual": 0.9,
           "eps_surprise": 26.85,
@@ -234,47 +238,8 @@
           "revenue_surprise": 7.04,
           "price_reaction": 19.61,
           "mega_cap_override": false,
-          "cmp": 65.98,
+          "cmp": 66.3,
           "ah_bmo_move": 11.01
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "entries": [
-        {
-          "ticker": "ELVA",
-          "company": "Electrovaya Inc",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 175.99999904632568,
-          "eps_estimate": 0.009,
-          "eps_actual": 0.016,
-          "eps_surprise": 77.78,
-          "revenue_estimate": 19.0867,
-          "revenue_actual": 19.2,
-          "revenue_surprise": 0.59,
-          "price_reaction": 9.65,
-          "mega_cap_override": false,
-          "cmp": 3.52,
-          "ah_bmo_move": null
-        },
-        {
-          "ticker": "ORCL",
-          "company": "Oracle Corp",
-          "session": "AMC",
-          "report_time": "16:30",
-          "market_cap": 376765.04545571416,
-          "eps_estimate": 1.8876,
-          "eps_actual": 2.04,
-          "eps_surprise": 8.07,
-          "revenue_estimate": 21318.853,
-          "revenue_actual": 22089.0,
-          "revenue_surprise": 3.61,
-          "price_reaction": 9.86,
-          "mega_cap_override": true,
-          "cmp": 120.01,
-          "ah_bmo_move": 2.65
         }
       ]
     }
