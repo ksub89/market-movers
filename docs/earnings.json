@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:00:34.333384-05:00",
+  "generated_at": "2026-12-21T07:00:36.427174-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -19,7 +19,7 @@
           "company": "Forward Industries Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 205.73887150526048,
+          "market_cap": 205.47947884082797,
           "eps_estimate": 0.0333,
           "eps_actual": 4.52,
           "eps_surprise": 13473.57,
@@ -28,7 +28,7 @@
           "revenue_surprise": -32.51,
           "price_reaction": 0.76,
           "mega_cap_override": false,
-          "cmp": 2.7,
+          "cmp": 2.69,
           "ah_bmo_move": null
         },
         {
@@ -53,7 +53,7 @@
           "company": "BlackBerry Ltd",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 7694.9654717159265,
+          "market_cap": 7625.46078291893,
           "eps_estimate": 0.05,
           "eps_actual": 0.09,
           "eps_surprise": 80.0,
@@ -62,7 +62,7 @@
           "revenue_surprise": 10.45,
           "price_reaction": 8.63,
           "mega_cap_override": false,
-          "cmp": 13.11,
+          "cmp": 12.99,
           "ah_bmo_move": null
         },
         {
@@ -70,7 +70,7 @@
           "company": "Optical Cable Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 111.1187973022461,
+          "market_cap": 110.62729183197021,
           "eps_estimate": 0.22,
           "eps_actual": 0.35,
           "eps_surprise": 59.09,
@@ -79,7 +79,7 @@
           "revenue_surprise": 6.41,
           "price_reaction": 59.75,
           "mega_cap_override": false,
-          "cmp": 12.57,
+          "cmp": 12.51,
           "ah_bmo_move": 40.99
         },
         {
@@ -104,7 +104,7 @@
           "company": "Micron Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 1041729.1443090821,
+          "market_cap": 1036285.191809082,
           "eps_estimate": 38.4958,
           "eps_actual": 39.93,
           "eps_surprise": 3.73,
@@ -113,7 +113,7 @@
           "revenue_surprise": 2.14,
           "price_reaction": -6.22,
           "mega_cap_override": true,
-          "cmp": 813.22,
+          "cmp": 810.08,
           "ah_bmo_move": -6.08
         },
         {
@@ -121,7 +121,7 @@
           "company": "Accenture plc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 132238.71096038818,
+          "market_cap": 132297.6985594177,
           "eps_estimate": 3.9378,
           "eps_actual": 4.02,
           "eps_surprise": 2.09,
@@ -130,7 +130,7 @@
           "revenue_surprise": 0.38,
           "price_reaction": -3.13,
           "mega_cap_override": true,
-          "cmp": 224.16,
+          "cmp": 224.26,
           "ah_bmo_move": null
         }
       ]
@@ -143,7 +143,7 @@
           "company": "MBody AI Ltd",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 11.665999853610993,
+          "market_cap": 11.773450300097466,
           "eps_estimate": -0.02,
           "eps_actual": -0.01,
           "eps_surprise": 50.0,
@@ -152,7 +152,7 @@
           "revenue_surprise": 46.43,
           "price_reaction": -9.1,
           "mega_cap_override": false,
-          "cmp": 0.76,
+          "cmp": 0.77,
           "ah_bmo_move": null
         },
         {
@@ -160,7 +160,7 @@
           "company": "Jabil Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 32477.350178222656,
+          "market_cap": 32588.2,
           "eps_estimate": 4.05,
           "eps_actual": 4.96,
           "eps_surprise": 22.47,
@@ -169,7 +169,7 @@
           "revenue_surprise": 13.93,
           "price_reaction": 20.99,
           "mega_cap_override": false,
-          "cmp": 316.42,
+          "cmp": 317.5,
           "ah_bmo_move": 13.66
         }
       ]
