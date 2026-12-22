@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:00:35.600465-05:00",
+  "generated_at": "2026-12-22T08:00:35.678191-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -23,7 +23,7 @@
           "company": "Forward Industries Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 204.68334556751552,
+          "market_cap": 200.71661772993775,
           "eps_estimate": 0.0333,
           "eps_actual": 4.52,
           "eps_surprise": 13473.57,
@@ -32,7 +32,7 @@
           "revenue_surprise": -32.51,
           "price_reaction": 0.76,
           "mega_cap_override": false,
-          "cmp": 2.58,
+          "cmp": 2.53,
           "ah_bmo_move": null
         },
         {
@@ -40,7 +40,7 @@
           "company": "Carmax Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 8295.044641152997,
+          "market_cap": 8300.681905450407,
           "eps_estimate": 0.4199,
           "eps_actual": 0.76,
           "eps_surprise": 81.0,
@@ -49,7 +49,7 @@
           "revenue_surprise": -0.19,
           "price_reaction": 13.9,
           "mega_cap_override": false,
-          "cmp": 58.86,
+          "cmp": 58.9,
           "ah_bmo_move": null
         },
         {
@@ -57,7 +57,7 @@
           "company": "BlackBerry Ltd",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 7616.496883468628,
+          "market_cap": 7615.620777721405,
           "eps_estimate": 0.05,
           "eps_actual": 0.09,
           "eps_surprise": 80.0,
@@ -74,7 +74,7 @@
           "company": "Optical Cable Corp",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 108.75993597746803,
+          "market_cap": 108.13832341652463,
           "eps_estimate": 0.22,
           "eps_actual": 0.35,
           "eps_surprise": 59.09,
@@ -83,7 +83,7 @@
           "revenue_surprise": 6.41,
           "price_reaction": 59.75,
           "mega_cap_override": false,
-          "cmp": 12.3,
+          "cmp": 12.23,
           "ah_bmo_move": null
         },
         {
@@ -108,7 +108,7 @@
           "company": "Micron Technology Inc",
           "session": "AMC",
           "report_time": "16:30",
-          "market_cap": 868467.5107041687,
+          "market_cap": 860677.2801583374,
           "eps_estimate": 38.5121,
           "eps_actual": 39.93,
           "eps_surprise": 3.68,
@@ -117,7 +117,7 @@
           "revenue_surprise": 2.1,
           "price_reaction": -6.22,
           "mega_cap_override": true,
-          "cmp": 768.11,
+          "cmp": 761.22,
           "ah_bmo_move": null
         },
         {
@@ -125,7 +125,7 @@
           "company": "Accenture plc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 130414.40565039129,
+          "market_cap": 130361.3128934552,
           "eps_estimate": 3.9378,
           "eps_actual": 4.02,
           "eps_surprise": 2.09,
@@ -134,7 +134,7 @@
           "revenue_surprise": 0.38,
           "price_reaction": -3.13,
           "mega_cap_override": true,
-          "cmp": 221.1,
+          "cmp": 221.01,
           "ah_bmo_move": null
         }
       ]
