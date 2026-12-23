@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:15:33.652704-05:00",
+  "generated_at": "2026-12-23T16:15:29.762307-05:00",
   "history": [
     {
       "date": "2026-09-04",
@@ -1823,6 +1823,30 @@
         "below_20": 1723,
         "above_50": 1266,
         "below_50": 1909
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "is_half_day": false,
+      "universe": 3096,
+      "pct_above_5": 64.66,
+      "pct_below_5": 35.34,
+      "pct_above_10": 71.41,
+      "pct_below_10": 28.59,
+      "pct_above_20": 49.61,
+      "pct_below_20": 50.36,
+      "pct_above_50": 41.93,
+      "pct_below_50": 58.07,
+      "counts": {
+        "universe": 3096,
+        "above_5": 2002,
+        "below_5": 1094,
+        "above_10": 2211,
+        "below_10": 885,
+        "above_20": 1536,
+        "below_20": 1559,
+        "above_50": 1298,
+        "below_50": 1798
       }
     }
   ]
