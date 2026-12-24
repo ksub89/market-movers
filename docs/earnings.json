@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:00:32.154065-05:00",
+  "generated_at": "2026-12-24T09:00:37.951302-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
@@ -11,16 +11,16 @@
           "company": "Citius Pharmaceuticals Inc",
           "session": "BMO",
           "report_time": "08:30",
-          "market_cap": 14.0,
+          "market_cap": 13.667651389956967,
           "eps_estimate": -0.41,
           "eps_actual": -0.31,
           "eps_surprise": 24.39,
           "revenue_estimate": 2.945,
           "revenue_actual": 2.1061,
           "revenue_surprise": -28.49,
-          "price_reaction": null,
+          "price_reaction": -2.37,
           "mega_cap_override": false,
-          "cmp": 0.51,
+          "cmp": 0.5,
           "ah_bmo_move": null
         }
       ]
