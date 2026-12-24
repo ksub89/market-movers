@@ -1,8 +1,12 @@
 {
-  "generated_at": "2026-12-23T21:00:37.050176-05:00",
+  "generated_at": "2026-12-24T06:00:30.830029-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
+    {
+      "date": "2026-12-24",
+      "entries": []
+    },
     {
       "date": "2026-12-23",
       "entries": []
@@ -13,10 +17,6 @@
     },
     {
       "date": "2026-12-21",
-      "entries": []
-    },
-    {
-      "date": "2026-12-18",
       "entries": []
     }
   ]
