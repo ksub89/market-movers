@@ -1,8 +1,12 @@
 {
-  "generated_at": "2026-12-30T21:01:07.635226-05:00",
+  "generated_at": "2026-12-31T06:01:04.576028-05:00",
   "min_surprise_pct": 20.0,
   "mega_cap_threshold_m": 99000.0,
   "days": [
+    {
+      "date": "2026-12-31",
+      "entries": []
+    },
     {
       "date": "2026-12-30",
       "entries": []
@@ -14,28 +18,6 @@
     {
       "date": "2026-12-28",
       "entries": []
-    },
-    {
-      "date": "2026-12-24",
-      "entries": [
-        {
-          "ticker": "CTXR",
-          "company": "Citius Pharmaceuticals Inc",
-          "session": "BMO",
-          "report_time": "08:30",
-          "market_cap": 13.566515684885344,
-          "eps_estimate": -0.41,
-          "eps_actual": -0.31,
-          "eps_surprise": 24.39,
-          "revenue_estimate": 2.945,
-          "revenue_actual": 2.1061,
-          "revenue_surprise": -28.49,
-          "price_reaction": -4.98,
-          "mega_cap_override": false,
-          "cmp": 0.49,
-          "ah_bmo_move": null
-        }
-      ]
     }
   ]
 }
